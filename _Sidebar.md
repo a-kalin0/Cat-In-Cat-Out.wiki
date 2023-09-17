@@ -12,45 +12,45 @@
    - [Description du projet](https://github.com/a-kalin0/Projet-Integration/wiki/Analyse-des-besoins-et-Backlog#Description-du-projet)
    - [Conception UI](https://github.com/a-kalin0/Projet-Integration/wiki/Analyse-des-besoins-et-Backlog#conception-de-lui)
    - [Backlog](https://github.com/a-kalin0/Projet-Integration/wiki/Backlog)
-3. [Analyse technique: Architecture et Backend]
-   - [Architecture]
-   - [Backend]
-   - [Base de données]
-4. [Analyse technique: Frontend]
-   - [Framework JS + Justification]
-   - [Framework CSS + Justification]
-   - [Organisation du code]
-   - [Apparence]
-   - [Fonctionnement]
-5. [Analyse technique: API]
-   - [Documentation de l'API]
-   - [Ressources et endpoints]
-   - [Choix de nommage]
-   - [Technologie utilisée]
-   - [Respect des principes REST]
-   - [Exemple fonctionnel d'endpoint]
-   - [Outil de test]
-6. [Collaboration, implémentation, outils]
-   - [Organisation du groupe]
-   - [Ambiance dans le groupe]
-   - [Outils utilisés]
-   - [Qualité du code]
-7. [US personnelles]
-8. [Testing]
-   - [Présentation globale des tests]
-   - [Tests individuels]
-9. [Déploiement et Sécurisation]
-   - [Choix du serveur]
-   - [Technique de déploiement]
-   - [Analyse de la sécurité]
-   - [Validation de la sécurité]
-   - [Cadre légal]
-   - [Bilan de la sécurisation]
-10. [Bilan du projet]
-    - [Bilan de la web app réalisée]
-    - [Points forts du projet]
-    - [Bilan de la Collaboration]
-    - [Temps consacré au projet]
-    - [Bilan global de la réalisation]
-    - [Bilans individuels]
-11. [Bibliographie]
+3. [Analyse technique: Architecture et Backend](https://github.com/a-kalin0/Projet-Integration/wiki/Architecture-et-Backend)
+   - [Architecture](https://github.com/a-kalin0/Projet-Integration/wiki/Architecture-et-Backend#Architecture)
+   - [Backend](https://github.com/a-kalin0/Projet-Integration/wiki/Architecture-et-Backend#Backend)
+   - [Base de données](https://github.com/a-kalin0/Projet-Integration/wiki/Architecture-et-Backend#Base-de-données)
+4. [Analyse technique: Frontend](https://github.com/a-kalin0/Projet-Integration/wiki/Frontend)
+   - [Framework JS + Justification](https://github.com/a-kalin0/Projet-Integration/wiki/Frontend#1-justification-du-choix-du-framework-js)
+   - [Framework CSS + Justification](https://github.com/a-kalin0/Projet-Integration/wiki/Frontend#2-justification-du-choix-pour-la-mise-en-oeuvre-du-css-framework)
+   - [Organisation du code](https://github.com/a-kalin0/Projet-Integration/wiki/Frontend#3-organisation-du-code)
+   - [Apparence](https://github.com/a-kalin0/Projet-Integration/wiki/Frontend#4-apparence)
+   - [Fonctionnement](https://github.com/a-kalin0/Projet-Integration/wiki/Frontend#5--fonctionnement)
+5. [Analyse technique: API](https://github.com/a-kalin0/Projet-Integration/wiki/API)
+   - [Documentation de l'API](https://github.com/a-kalin0/Projet-Integration/wiki/Documentation-de-l'API)
+   - [Ressources et endpoints](https://github.com/a-kalin0/Projet-Integration/wiki/API#ressources)
+   - [Choix de nommage](https://github.com/a-kalin0/Projet-Integration/wiki/API#choix-de-nommages)
+   - [Technologie utilisée](https://github.com/a-kalin0/Projet-Integration/wiki/API#choix-de-nommages)
+   - [Respect des principes REST](https://github.com/a-kalin0/Projet-Integration/wiki/API#respect-des-principes-rest-15)
+   - [Exemple fonctionnel d'endpoint](https://github.com/a-kalin0/Projet-Integration/wiki/API#exemple-fonctionnel-dendpoint-de-lapi)
+   - [Outil de test](https://github.com/a-kalin0/Projet-Integration/wiki/API#outil-de-test-de-lapi)
+6. [Collaboration, implémentation, outils](https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils)
+   - [Organisation du groupe](https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils#Organisation-du-groupe)
+   - [Ambiance dans le groupe](https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils#Ambiance-dans-le-groupe)
+   - [Outils utilisés](https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils#Outils-utilisés)
+   - [Qualité du code](https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils#Qualité-du-code)
+7. [US personnelles](https://github.com/a-kalin0/Projet-Integration/wiki/US-personelles)
+8. [Testing](https://github.com/a-kalin0/Projet-Integration/wiki/Testing)
+   - [Présentation globale des tests](https://github.com/a-kalin0/Projet-Integration/wiki/Testing#Présentation-globale-des-tests)
+   - [Tests individuels](https://github.com/a-kalin0/Projet-Integration/wiki/Testing#Tests-individuels)
+9. [Déploiement et Sécurisation](https://github.com/a-kalin0/Projet-Integration/wiki/Déploiement-et-Sécurisation)
+   - [Choix du serveur](https://github.com/a-kalin0/Projet-Integration/wiki/Déploiement-et-Sécurisation#Choix-du-serveur)
+   - [Technique de déploiement](https://github.com/a-kalin0/Projet-Integration/wiki/Déploiement-et-Sécurisation#Technique-de-déploiement)
+   - [Analyse de la sécurité](https://github.com/a-kalin0/Projet-Integration/wiki/Déploiement-et-Sécurisation#Analyse-de-la-sécurité)
+   - [Validation de la sécurité](https://github.com/a-kalin0/Projet-Integration/wiki/Déploiement-et-Sécurisation#Validation-de-la-sécurité)
+   - [Cadre légal](https://github.com/a-kalin0/Projet-Integration3/wiki/Déploiement-et-Sécurisation#Cadre-légal)
+   - [Bilan de la sécurisation](https://github.com/a-kalin0/Projet-Integration/wiki/Déploiement-et-Sécurisation#Bilan-de-la-sécurisation)
+10. [Bilan du projet](https://github.com/a-kalin0/Projet-Integration/wiki/Bilan-du-projet)
+    - [Bilan de la web app réalisée](https://github.com/a-kalin0/Projet-Integration/wiki/Bilan-du-projet#Bilan-de-la-web-app-réalisée)
+    - [Points forts du projet](https://github.com/a-kalin0/Projet-Integration/wiki/Bilan-du-projet#Points-forts-du-projet)
+    - [Bilan de la Collaboration](https://github.com/a-kalin0/Projet-Integration/wiki/Bilan-du-projet#Bilan-de-la-Collaboration)
+    - [Temps consacré au projet](https://github.com/a-kalin0/Projet-Integration/wiki/Bilan-du-projet#Temps-consacré-au-projet)
+    - [Bilan global de la réalisation](https://github.com/a-kalin0/Projet-Integration/wiki/Bilan-du-projet#Bilan-global-de-la-réalisation)
+    - [Bilans individuels](https://github.com/a-kalin0/Projet-Integration/wiki/Bilan-du-projet#Bilans-individuels)
+11. [Bibliographie](https://github.com/a-kalin0/Projet-Integration/wiki/Bibliographie)
