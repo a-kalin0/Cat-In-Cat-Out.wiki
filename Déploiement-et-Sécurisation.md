@@ -48,5 +48,5 @@ voir ci-dessus
 ## Bilan de la sécurisation
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
-Nous nous sommes concentré sur le déploiement étant donné le peu de temps qu'il nous restait, nous n'avons donc pas implémenter de sécurisation particulière au niveau du serveur.
+
 
