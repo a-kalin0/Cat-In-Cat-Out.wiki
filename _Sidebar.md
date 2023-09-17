@@ -6,12 +6,12 @@
    - [Technologies choisies](https://github.com/a-kalin0/Projet-Integration/wiki#technologies-choisies)
    - [Site du projet](https://github.com/a-kalin0/Projet-Integration/wiki#site-du-projet)
    - [Liens vers les outils](https://github.com/a-kalin0/Projet-Integration/wiki#liens-vers-les-outils)
-2. [Analyse des besoins et Backlog]
-   - [Description du client]
-   - [Contacts avec le client]
-   - [Description du projet]
-   - [Conception UI]
-   - [Backlog]
+2. [Analyse des besoins et Backlog](https://github.com/a-kalin0/Projet-Integration/wiki/Analyse-des-besoins-et-Backlog)
+   - [Description du client](https://github.com/a-kalin0/Projet-Integration/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
+   - [Contacts avec le client](https://github.com/a-kalin0/Projet-Integration/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
+   - [Description du projet](https://github.com/a-kalin0/Projet-Integration/wiki/Analyse-des-besoins-et-Backlog#Description-du-projet)
+   - [Conception UI](https://github.com/a-kalin0/Projet-Integration/wiki/Analyse-des-besoins-et-Backlog#conception-de-lui)
+   - [Backlog](https://github.com/a-kalin0/Projet-Integration/wiki/Backlog)
 3. [Analyse technique: Architecture et Backend]
    - [Architecture]
    - [Backend]
