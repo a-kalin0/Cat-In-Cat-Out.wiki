@@ -9,7 +9,7 @@ Anthony Iv | Antho3004 |  |
 Arthur Kalinowska | a-kalin0 |  | 
 Olivia Kinnen | o-kinnen |  | 
 Antoine Moens Pennewaert | | |
-Lucas Pironnet | | |
+Lucas Pironnet | PirLucas | |
 Tatiana Saragossi | tatianaephec |  | 
 
 
