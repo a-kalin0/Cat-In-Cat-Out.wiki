@@ -17,7 +17,9 @@ Tatiana Saragossi | tatianaephec |  |
 ## Description du projet
  
 L'objectif du projet est d'aider les possesseurs d'animaux de compagnie (chat ou chien) de savoir quand leur animal est à la maison ou dehors, ainsi que de récolter des données sur l'animal.
+
 Le système consisterai en un accessoire à ajouter à une chatière qui envoie des informations à une webapp à laquelle l'utilisateur à accès qui lui permet de voir les informations de la chatière.
+
 Le but est de rendre plus accessible le suivi de son animal.
 
 
