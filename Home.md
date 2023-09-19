@@ -13,6 +13,7 @@ Lucas Pironnet | PirLucas | |
 Tatiana Saragossi | tatianaephec |  | 
 
 
+Lucas: Backend, dev, peut faire un peu de tout pour le reste
 
 ## Description du projet
  
