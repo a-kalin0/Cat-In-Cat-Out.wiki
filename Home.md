@@ -18,12 +18,13 @@ Lucas: Backend, dev, peut faire un peu de tout pour le reste
 ## Description du projet
  
 L'objectif du projet est:
-* d'aider les possesseurs d'animaux de compagnie (chat ou chien) à savoir quand leur animal est à la maison ou dehors
+* d'aider les possesseurs d'animaux de compagnie (chat ou chien) à savoir quand leur animal est à la maison ou dehors.
 * de récolter des données sur l'animal (heure d'entrée, sortie, ...).
 
-Le système consisterai en un accessoire à pluguer sur une chatière et qui enverrai des informations à une webapp sur laquelle l'utilisateur accéderait à des informations renvoyée par la chatière.
+Le système consisterai en un accessoire constitué de deux modules à placer sur une chatière classique, un en dehors et un autre à l'intérieur. 
+Les modules enverraient des informations à une webapp sur laquelle l'utilisateur accéderait à aux informations reçue sur les animaux enregistrés ou non enregistrer sur base de la couleur de leur pelage.
 
-Le but est de rendre plus accessible le suivi de son animal.
+Le but est de rendre plus accessible le suivi de son animal en pouvant transformer une chatière classique en chatière "connectée" sans gros frais.
 
 
 ## Technologies choisies
