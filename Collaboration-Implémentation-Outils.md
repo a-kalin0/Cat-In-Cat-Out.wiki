@@ -22,7 +22,7 @@ _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si 
 
 Nous avons choisi Trello pour sa simplicité d'utilisation ainsi que son design qui est plus attrayant que Github project.
 
-[Lien du Trello](https://trello.com/b/Nw3bZd2z/catdoor)
+[Lien du Trello](https://trello.com/b/Nw3bZd2z/cico)
 
 
 
