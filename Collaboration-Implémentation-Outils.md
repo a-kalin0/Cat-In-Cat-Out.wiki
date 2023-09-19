@@ -7,6 +7,7 @@ Les réunions en distanciel se feront via teams ou discord selon l'avancée du p
 
 # Ambiance dans le groupe
 
+L'ambiance est agréable et très friendly
 
 # Outils utilisés
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
