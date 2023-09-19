@@ -21,6 +21,7 @@ _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
 Nous avons choisi Trello pour sa simplicité d'utilisation ainsi que son design qui est plus attrayant que Github project.
+
 [Lien du Trello](https://trello.com/b/Nw3bZd2z/catdoor)
 
 
