@@ -58,4 +58,8 @@ Date|Eléments discutés | Feedback du client
 
 Schéma du plan du site : 
 
+# Backlog 
 
+[Cliquez ici !](https://github.com/a-kalin0/Projet-Integration/wiki/Backlog)
+
+Voici le lien du backlog :) 
