@@ -2,7 +2,8 @@
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
 
-
+Nous organiserons une réunion en présentiel durant nos heures creuses le lundi ou le mardi à l'Open Lab.
+Les réunions en distanciel se feront via teams ou discord selon l'avancée du projet et nous communiquerons essentiellement sur discord.
 
 # Ambiance dans le groupe
 
