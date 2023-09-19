@@ -16,7 +16,7 @@ _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients 
 
 
 
-## Gestionnaire de tâches : GitHub Project ==> Trello
+## Gestionnaire de tâches : Trello
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
