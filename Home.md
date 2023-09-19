@@ -8,7 +8,7 @@ Carlos Iglesias Garcia | iglesias1602 | |
 Anthony Iv | Antho3004 |  | 
 Arthur Kalinowska | a-kalin0 |  | 
 Olivia Kinnen | o-kinnen |  | 
-Antoine Moens Pennewaert | | |
+Antoine Moens Pennewaert | Fire-Aspect | |
 Lucas Pironnet | PirLucas | |
 Tatiana Saragossi | tatianaephec |  | 
 
