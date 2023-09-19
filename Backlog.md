@@ -1,14 +1,5 @@
 # Liste des utilisateurs
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple : ]_
-* Administrateur du site : administrateur de l'entreprise ou ses proches collaborateurs : ils n'ont pas de connaissances pointues en informatique et peuvent donc modifier le site uniquement via une interface graphique. Ils auraient accès à une interface administrateur protégée par un identifiant et un mot de passe. 
 
-* Visiteurs (client non connecté): personnes arrivant sur le site soit par hasard, soit en voulant en savoir plus sur l'entreprise et ses activités. Il aurait les mêmes droits que les clients connectés à une différence près : il ne pourra pas soumettre de demande sur un service ou produit.
-
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès].  
-Client qui serait généralement le gérant d'une entreprises demandant les services de la société Sotrexco International (SI). Les besoins dépendraient de la demande du client (il pourrait avoir une demande concernant un ou plusieurs volets de l'activité de la société SI.  
-Pour en savoir plus sur les activités de l'entreprise, veuillez vous référer à la slide 5 du power point dont voici le lien :  
-[Lien](https://ephec-my.sharepoint.com/:p:/g/personal/he201992_students_ephec_be/EYT3wwLGIwZIgH74_9rW0N8BzKk-ocEGRQcoH5sJa_WUqg?e=DegXi6).  
-Le client aurait accès à ses informations personnelles ainsi que le formulaire pour une nouvelle demande.
 
 
 # User Stories
