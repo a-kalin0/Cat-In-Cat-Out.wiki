@@ -26,6 +26,17 @@ Les modules enverraient des informations à une webapp sur laquelle l'utilisateu
 
 Le but est de rendre plus accessible le suivi de son animal en pouvant transformer une chatière classique en chatière "connectée" sans gros frais.
 
+## Rôle des membres du groupe
+Nom | Electronique | Base de donnée | Dev Frontend | Dev Backend | Dev elec | Design elec | Wiki 
+----|--------------|----------------|--------------|-------------|----------|-------------|-----
+Carlos | X| | | | | |
+Anthony Iv | | | | | | |
+Arthur Kalinowska | | | | | | | 
+Olivia Kinnen | | | | | | |
+Antoine Moens Pennewaert | | | | | | |
+Lucas Pironnet | | | | | | |
+Tatiana Saragossi|X| | | |X|X|
+
 
 ## Technologies choisies
 
