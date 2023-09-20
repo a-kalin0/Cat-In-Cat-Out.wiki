@@ -9,7 +9,7 @@ Anthony Iv | Antho3004 |  |
 Arthur Kalinowska | a-kalin0 |  | 
 Olivia Kinnen | o-kinnen |  | 
 Antoine Moens Pennewaert | Fire-Aspect | |
-Lucas Pironnet | PirLucas | |
+Lucas Pironet | PirLucas | |
 Tatiana Saragossi | tatianaephec |  | 
 
 
@@ -33,7 +33,7 @@ Anthony Iv | | | | | | |
 Arthur Kalinowska | | | | | | | 
 Olivia Kinnen | | | | | | |
 Antoine Moens Pennewaert | | | | | | |
-Lucas Pironnet | | | | | | |
+Lucas Pironet | | | | | | |
 Tatiana Saragossi|X| | | |X|X|
 
 
