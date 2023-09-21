@@ -1,4 +1,4 @@
-# Projet D'intégration
+# Cat In Cat Out
 
 ## Membres du groupe
 
