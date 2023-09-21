@@ -32,7 +32,7 @@ Carlos | X| | | | | |
 Anthony Iv | | | | | | |
 Arthur Kalinowska | | | | | | | 
 Olivia Kinnen |X| | |X|X| |X|
-Antoine Moens Pennewaert | | | | | | |
+Antoine Moens Pennewaert |X| | |X|X| |
 Lucas Pironet | | | | | | |
 Tatiana Saragossi|X| | | |X|X|
 
