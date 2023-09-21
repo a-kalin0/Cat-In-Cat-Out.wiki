@@ -28,7 +28,7 @@ Le but est de rendre plus accessible le suivi de son animal en pouvant transform
 ## Rôle des membres du groupe
 Nom | Electronique | Base de donnée | Dev Frontend | Dev Backend | Dev elec | Design elec | Wiki 
 ----|--------------|----------------|--------------|-------------|----------|-------------|-----
-Carlos | X| | X| X| X| |
+Carlos | X| | X| | X| |
 Anthony Iv |X| |X| |X| |
 Arthur Kalinowska | |X|X|X| |X|X|
 Olivia Kinnen |X| | |X|X| |X|
