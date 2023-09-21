@@ -31,7 +31,7 @@ Nom | Electronique | Base de donnée | Dev Frontend | Dev Backend | Dev elec | D
 Carlos | X| | | | | |
 Anthony Iv | | | | | | |
 Arthur Kalinowska | | | | | | | 
-Olivia Kinnen | | | | | | |
+Olivia Kinnen |X| | |X|X| |X|
 Antoine Moens Pennewaert | | | | | | |
 Lucas Pironet | | | | | | |
 Tatiana Saragossi|X| | | |X|X|
