@@ -29,7 +29,7 @@ Le but est de rendre plus accessible le suivi de son animal en pouvant transform
 Nom | Electronique | Base de donnée | Dev Frontend | Dev Backend | Dev elec | Design elec | Wiki 
 ----|--------------|----------------|--------------|-------------|----------|-------------|-----
 Carlos | X| | | | | |
-Anthony Iv |x| |x| |x| |
+Anthony Iv |X| |X| |X| |
 Arthur Kalinowska | | | | | | | 
 Olivia Kinnen |X| | |X|X| |X|
 Antoine Moens Pennewaert |X| | ||X|X|
