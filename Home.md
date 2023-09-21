@@ -33,7 +33,7 @@ Anthony Iv |x| |x| |x| |
 Arthur Kalinowska | | | | | | | 
 Olivia Kinnen |X| | |X|X| |X|
 Antoine Moens Pennewaert |X| | ||X|X|
-Lucas Pironet | | | | | | |
+Lucas Pironet | |x | x | x | x | |
 Tatiana Saragossi|X| | | |X|X|
 
 
