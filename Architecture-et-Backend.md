@@ -18,8 +18,15 @@ _[ Toute information technique utile au projet.]_
 # Backend
 
 
+https://radixweb.com/blog/django-vs-nodejs#Overview
+
+https://www.scaler.com/topics/django/nodejs-vs-django/
+
+
 
 ## 1. Justification du choix 
+
+1e jet: Il semble que django soit un bon choix, car il est présenté comme étant le meilleur framework pour rapidement creer un site web simple, qui puisse etre étendu par la suite, il est meilleur d'un point de vue sécurité et le point sur lequel node.js le bat, la vitesse de traitement des requêtes, n'est pas très impactant, car notre site ne concerne de base qu'un public limité
 ## 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
