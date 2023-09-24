@@ -36,3 +36,5 @@ Numéro|Titre| Explication | Endpoints | Exemple requête | Exemple réponse
 ## Exemple fonctionnel d'Endpoint de l'API
 
 ## Outil de test de l'API 
+
+Postman
