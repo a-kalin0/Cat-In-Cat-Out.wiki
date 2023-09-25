@@ -39,9 +39,9 @@ Tatiana Saragossi|X| | | |X||X|
 
 ## Technologies choisies
 
-* Backend : 
+* Backend : Nodejs ou django, à décider
 * Frontend : 
-* Base de données : 
+* Base de données : mariaDB
 * Autres : 
 
 ## Site du projet
