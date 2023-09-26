@@ -47,7 +47,7 @@
    - [Déploiement](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Architecture-Schémas#déploiement-de-lapplication)
 9. [Testing](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing)
    - [Présentation globale](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#présentation-globale-des-tests)
-   - [Tests unitaires + code coverage][(https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils#Ambiance-dans-le-groupe](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#tests-unitaires-et-code-coverage--bilan))
+   - [Tests unitaires + code coverage](https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils#Ambiance-dans-le-groupe](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#tests-unitaires-et-code-coverage--bilan))
    - [Test d'intégration](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#tests-dintégration--bilan)
    - [Tests end-to-end](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#tests-end-to-end--bilan)
    - [Tests physiques](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#tests-physiques--bilan)
