@@ -1,18 +1,9 @@
-# Déploiement
-## Choix du serveur d'hébergement
+# Analyse de la sécurité
 
-## Technique de déploiement
-
+## Biens à protéger
 
 
-
-# Sécurisation 
-## Analyse de la sécurité
-
-### Biens à protéger
-
-
-### Risques
+## Risques
 
 [Pour chaque élément, indiquez : 
   - quelles menaces risquent de l'impacter, 
@@ -22,11 +13,11 @@ voir ci-dessus
 
 
 
-### Contre-mesures
+## Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
-### Suivi de la sécurisation
+## Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 
@@ -34,18 +25,12 @@ voir ci-dessus
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
 
-## Cadre légal
 
-### Contraintes légales
+# Tests End-To-End
 
-[Présentation des contraintes légales s'appliquant à votre application]
+# Tests physiques
 
-
-### Mise en oeuvre de ces contraintes
-
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
-
-## Bilan de la sécurisation
+# Bilan de la sécurisation
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
 
