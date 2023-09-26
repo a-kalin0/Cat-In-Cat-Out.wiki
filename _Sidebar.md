@@ -1,6 +1,6 @@
 # Table des matières
 
-0. [Infos de base et Liens](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#cat-in-cat-out)
+0. [Infos de base et Liens](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#home)
    - [Membres du groupe](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#membres-du-groupe)
    - [Idée du projet](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#idée-du-projet)
    - [Résumé des activités](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#résumé-des-activités-des-membres-du-groupe)
@@ -8,10 +8,10 @@
    - [Gestionnaire de sources](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#gestionnaire-de-sources)
    - [Gestionnaire de tâches](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#gestionnaire-de-tâches)
    - [Gestionnaire de temps](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#gestionnaire-de-temps)
-1. [Client]()
-   - [Description du client]()
-   - [Description des utilisateurs cibles]()
-   - [Contacts avec le client]()
+1. [Client](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Client)
+   - [Description du client](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Client#description-du-client)
+   - [Description des utilisateurs cibles](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Client#utilisateurs-cibles)
+   - [Contacts avec le client](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Client#réunions-avec-le-client)
 2. [Projet]()
    - [Description du projet]()
    - [Maquettes du projet]()
