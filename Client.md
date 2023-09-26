@@ -1,9 +1,8 @@
 # Description du Client
 
-## Présentation du client 
+# Utilisateurs Cibles
 
-
-# Contacts avec le client
+# Réunions avec le client
 
 1. Organisation des interactions avec le client
 
@@ -12,8 +11,8 @@
  
 
 
-Date|Eléments discutés | Feedback du client                                                            
-----|------------------|-------------------                                                     
+Date|Eléments discutés | Questions préparées| Feedback du client |                                                            
+----|------------------|--------------------|---------------------|                                                     
 à venir | à venir | à venir 
 à venir | à venir | à venir 
 à venir | à venir | à venir 
@@ -42,28 +41,8 @@ Le client désire un accessoire qui s'accroche à sa chatière facilement, qui f
 
 Moins cher que ce qui existe, permet d'éviter l'angoisse de chercher son animal.
 
-## 5. Contraintes 
 
 
-## 6. Alternatives existantes
-
-
-## 7. Objectifs long terme de ce projet 
-
-
-# Conception de l'UI
-
-1. Présentation des principes de conception UI/UX 
-
-
-2. Design
- 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
-
-
-Schéma du plan du site : 
-
-# Backlog 
 
 [Cliquez ici !](https://github.com/a-kalin0/Projet-Integration/wiki/Backlog)
 
