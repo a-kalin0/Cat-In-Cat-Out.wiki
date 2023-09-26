@@ -19,13 +19,4 @@ Date|Eléments discutés | Questions préparées| Feedback du client |
 à venir | à venir | à venir 
 à venir | à venir | à venir 
                           
-        
 
-
-
-
-
-
-[Cliquez ici !](https://github.com/a-kalin0/Projet-Integration/wiki/Backlog)
-
-Voici le lien du backlog :) 
