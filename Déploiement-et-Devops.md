@@ -1,6 +1,8 @@
-# Déploiement
+# Déploiement du projet
 
-## Technique de déploiement
+
+# Application du principe Devops et CI/CD
+
 
 ## Cadre légal
 
