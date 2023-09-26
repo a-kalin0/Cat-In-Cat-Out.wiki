@@ -84,4 +84,6 @@
     - [Antoine Moens Pennewaert](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/US-personelles#us-perso-antoine-moens-pennewaert)
     - [Lucas Pironet](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/US-personelles#us-perso-lucas-pironet)
     - [Tatiana Saragossi](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/US-personelles#us-perso-tatiana-saragossi)
-20. [Vidéo et screenshots du projet]()
+20. [Vidéo et screenshots du projet](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Vidéo-et-screenshots-du-projet)
+    - [Vidéo du projet](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Vidéo-et-screenshots-du-projet#vidéo-du-projet)
+    - [Screenshots du projet](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Vidéo-et-screenshots-du-projet#screenshots-du-projet)
