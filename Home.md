@@ -14,7 +14,7 @@ Tatiana Saragossi | tatianaephec |  |
 
 
 
-## Description du projet
+## Idée du projet
  
 L'objectif du projet est:
 * d'aider les possesseurs d'animaux de compagnie (chat ou chien) à savoir quand leur animal est à la maison ou dehors.
@@ -25,7 +25,8 @@ Les modules enverraient des informations à une webapp sur laquelle l'utilisateu
 
 Le but est de rendre plus accessible le suivi de son animal en pouvant transformer une chatière classique en chatière "connectée" sans gros frais.
 
-## Rôle des membres du groupe
+## Résumé des activités des membres du groupe
+
 Nom | Electronique | Base de donnée | Dev Frontend | Dev Backend | Dev elec | Design elec | Wiki 
 ----|--------------|----------------|--------------|-------------|----------|-------------|-----
 Carlos | X| | X| | X| |
@@ -36,24 +37,20 @@ Antoine Moens Pennewaert |X| | ||X|X|
 Lucas Pironet | |X | X | X | X | |
 Tatiana Saragossi|X| | | |X||X|
 
+## Application
 
-## Technologies choisies
+[Accès au site du projet]()
 
-* Backend : Nodejs ou django, à décider
-* Frontend : 
-* Base de données : mariaDB
-* Autres : 
+## Gestionnaire de sources
 
-## Site du projet
+* [Gestionaire de sources]()
 
-[Accès au site du projet]
+## Gestionnaire de tâches
 
-## Liens vers les outils
+* [Gestionnaire de tâches]()
 
-* [Gestionnaire de tâches]
-* [Gestionnaire de temps]
-* [Fichier de suivi]
-* [Documentation de l'API]
-* [Vidéo de présentation du projet final]
-* [Historique des commits du Wiki]
-* ...
+## Gestionnaire de temps
+
+* [Gestionnaire de temps]()
+
+
