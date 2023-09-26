@@ -1,6 +1,8 @@
 # Bilan des implémentations individuelles d'US
 
-## US perso étudiant 1 ANTHONY IV
+## US perso CARLOS IGLESIAS
+
+## US perso ANTHONY IV
 
 ### 1. Analyse de la US individuelle
 
@@ -13,38 +15,15 @@
 
 ### 3. Bilan
 
+## US perso ARTHUR KALINOWSKA
 
-## US perso étudiant 2 ARTHUR KALINOWSKA
+## US perso OLIVIA KINNEN
 
-### 1. Analyse de la US individuelle
+## US perso ANTOINE MOENS PENNEWAERT
 
+## US perso LUCAS PIRONET
 
+## US perso TATIANA SARAGOSSI
 
-### 2. Présentation de la US individuelle
-
-
-
-### 3. Bilan
-
-
-## US perso étudiant 3 OLIVIA KINNEN
-
-### 1. Analyse de la US individuelle
-
-
-### 2. Présentation de la US individuelle
-
-### 3. Bilan
-
-
-## US perso étudiant 4 TATIANA SARAGOSSI
-
-### 1. Analyse de la US individuelle
-
-
-### 2. Présentation de la US individuelle
-
-
-### 3. Bilan
 
 
