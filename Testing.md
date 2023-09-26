@@ -2,7 +2,7 @@
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
-## Tests unitaires : Bilan
+# Tests unitaires et code coverage : Bilan
 
 [A indiquer : 
 - le nombre de test, 
@@ -16,21 +16,17 @@
 
 
 
-## Tests d'intégration : Bilan 
+# Tests d'intégration : Bilan 
 
 
-## Tests end-to-end : Bilan 
+# Tests end-to-end : Bilan 
+
+# Tests physiques : Bilan
 
 
-
-
-## Bilan général des tests
+# Bilan général des tests
 
 [Analyse de la qualité de la validation du projet]
-
-# Tests individuels
-
-
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
