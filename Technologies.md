@@ -19,6 +19,14 @@ Maria Db ou DB intégrée à la plateforme d'hébergement
 
 # Techno intégrée
 
+# Caméra
+Nous avons choisis d'utiliser 2 caméra afin de pouvoir voir les rentrée et sortie du chat. Il y aurait donc 2 caméra : une à l'extérieur de la maison et une à l'intérieur.
+
+Voici différents types de caméras que nous pourrions utiliser:
+
+* [Mini Camera Espion WiFi IP Cachee sans Fil Full HD 1080P Enregistreur, Micro Nanny Cam de Surveillance avec Vision Nocturne Infrarouge et Detection de Mouvement, Interieur/Exterieur](https://www.amazon.com.be/Enregistreur-Surveillance-Infrarouge-Detection-Mouvement/dp/B09JHS9BCM/ref=sr_1_5?keywords=mini%2Bcamera%2Bde%2Bsurveillance%2Bexterieur&qid=1695826805&sr=8-5&th=1)
+* 
+
 # Capteurs
 
 # Électronique 
