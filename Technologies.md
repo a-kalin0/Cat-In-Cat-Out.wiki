@@ -29,6 +29,11 @@ Voici différents types de caméras que nous pourrions utiliser:
 
 # Capteurs
 
+**Capteur de mouvement :** 
+Le capteur de mouvement pourrait être utilisés pour détecter quand un animal passe devant la chatière.
+- [Comment utiliser le capteur de mouvement PIR HC-SR501 avec Arduino](https://www.volta.ma/comment-utiliser-le-capteur-de-mouvement-pir-hc-sr501-avec-arduino/arduino/)
+- [Vidéo youtube sur comment fonctionne le capteur HC-SR501](https://www.youtube.com/watch?v=-Xi34RErYUk&ab_channel=Lasdi)
+
 # Électronique 
 
 # Serveurs
