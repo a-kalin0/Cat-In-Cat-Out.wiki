@@ -28,11 +28,17 @@ Voici différents types de caméras que nous pourrions utiliser:
 * 
 
 # Capteurs
+Pour le capteur on pourrait partir sur soit un capteur de mouvement, soit sur un capteur d'obstacle
 
-**Capteur de mouvement :** 
+**1. Capteur de mouvement :** 
 Le capteur de mouvement pourrait être utilisés pour détecter quand un animal passe devant la chatière.
 - [Comment utiliser le capteur de mouvement PIR HC-SR501 avec Arduino](https://www.volta.ma/comment-utiliser-le-capteur-de-mouvement-pir-hc-sr501-avec-arduino/arduino/)
 - [Vidéo youtube sur comment fonctionne le capteur HC-SR501](https://www.youtube.com/watch?v=-Xi34RErYUk&ab_channel=Lasdi)
+
+**2. Capteur d'obstacle :**
+Le capteur d'obstacle pourrait être placé de manière à surveiller l'ouverture de la chatière, et lorsqu'un chat passe à travers l'ouverture, le capteur détecte le mouvement et envoie cette information à notre système.
+- [Capteur de proximité Infrarouge – FC 51 – Arduino](https://mataucarre.fr/index.php/2017/05/24/capteur-de-proximite-infra-rouge-fc-51-arduino/)
+
 
 # Électronique 
 
