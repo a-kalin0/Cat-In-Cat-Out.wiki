@@ -4,6 +4,8 @@
 
 Date de défense du projet : Jeudi 21 Décembre 2023
 
+Planning du projet d'intégration : [Lien](https://ephec.sharepoint.com/:x:/r/sites/Projetdintgrationtudiants2023/Documents%20partages/General/Pojet-integration_planning-2023_part1.xlsx?d=wc45810f957dd40c5bf880d981f0e652f&csf=1&web=1&e=RrI64a) 
+
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
