@@ -1,5 +1,7 @@
 # Sprint Planning Meeting
 
+Effectué le 21/09. Le groupe à décidé de focaliser ce meeting sur la préparation du projet, la recherche de technologie, séparation des US en tanche techniques. Chaque membre est responsable d'une partie. Les technologies doivent être trouvée pour la moitié du wiki, l'avancement du projet en lui-même commencera apres cette moitié.
+
 # Daily Scrum Meeting
 
 # Sprint Review
