@@ -13,6 +13,10 @@ Avantages de nodes.js
 
 # Frontend
 
+Choix du langage et justification : 
+
+Choix du framework et justification : 
+
 # DB
 
 Maria Db ou DB intégrée à la plateforme d'hébergement
