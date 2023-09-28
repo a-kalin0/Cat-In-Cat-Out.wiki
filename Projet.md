@@ -20,3 +20,6 @@ Le client désire un accessoire qui s'accroche à sa chatière facilement, qui f
 Moins cher que ce qui existe, permet d'éviter l'angoisse de chercher son animal.
 
 # Contraintes du projet
+
+Contrainte de temps: le projet doit être fini pour décembre.
+Contrainte matérielle: le projet doit être faisable avec un budget raisonnable dans le cadre d'un projet de cours
