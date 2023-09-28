@@ -1,5 +1,9 @@
 # Cat In Cat Out
 
+## Infos Importantes
+
+Date de défense du projet : Jeudi 21 Décembre 2023
+
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
