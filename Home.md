@@ -43,7 +43,7 @@ Tatiana Saragossi|X| | | |X||X|
 
 ## Gestionnaire de sources
 
-* [Gestionaire de sources]()
+* [Gestionaire de sources](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Bibliographie)
 
 ## Gestionnaire de tâches
 
