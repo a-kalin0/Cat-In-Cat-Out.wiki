@@ -2,6 +2,7 @@
 Notre client est Marine Lemoine, une amie d'un membre du groupe qui a un chat et qui compte installer une chatière très bientôt.
 Elle est très interessé par notre projet car elle souhaite notamment connaitre les heures d'entrée et sortie de son chat.
 # Utilisateurs Cibles
+Le profil type de l'utilisateur cible est une personne qui possède un ou plusieurs chat, une chatière et qui désire pouvoir suivre les habitudes de son chat.
 
 # Réunions avec le client
 
