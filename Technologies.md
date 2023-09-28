@@ -17,6 +17,8 @@ Choix du langage et justification :
 
 Choix du framework et justification : 
 
+Comparaison avec d'autres langages et frameworks existants : 
+
 # DB
 
 Maria Db ou DB intégrée à la plateforme d'hébergement
