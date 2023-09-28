@@ -1,4 +1,6 @@
-# Technologies intégrées
+# Notions technologiques intégrées
+
+Notre projet intègre différents aspects 
 
 1. 
 
