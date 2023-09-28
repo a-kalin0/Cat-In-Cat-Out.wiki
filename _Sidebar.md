@@ -21,6 +21,7 @@
 3. [Backlog](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Backlog)
    - [Backlog](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Backlog#lien-vers-le-backlog)
 4. [Intégration](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Intégration)
+   - [Technologies Intégrées](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Intégration#technologies-intégrées)
 5. [Sprints](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprints)
    - [Sprint 1](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprint-1)
    - [Sprint 2](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprint-2)
