@@ -30,9 +30,10 @@ Nous avons choisis d'utiliser 2 caméra afin de pouvoir voir les rentrée et sor
 
 Voici la caméra que nous comptons utiliser:
 
-* [Module caméra v3 Raspberry Pi](https://www.kubii.com/fr/accessoires-officiels-raspberry-pi/3878-1690-module-camera-v3-raspberry-pi-3272496313699.html#/angle-grand_angle_120)
+[Module caméra v3 Raspberry Pi](https://www.kubii.com/fr/accessoires-officiels-raspberry-pi/3878-1690-module-camera-v3-raspberry-pi-3272496313699.html#/angle-grand_angle_120)
 
 Pour le connecter au Rasbery Pi, nous devrions utiliser ce cable:
+
 [Nappe pour Caméra Pi Zero](https://www.kubii.com/fr/cables-adaptateurs-convertisseurs/1830-cable-pour-camera-pi-zero-edition-kubii-3272496006768.html)
 
 # Capteurs
