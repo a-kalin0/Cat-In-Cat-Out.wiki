@@ -16,7 +16,7 @@ Tatiana Saragossi | tatianaephec |  |
 
 ## Idée du projet
  
-L'objectif du projet est:
+La raison du projet est:
 * d'aider les possesseurs d'animaux de compagnie (chat ou chien) à savoir quand leur animal est à la maison ou dehors.
 * de récolter des données sur l'animal (heure d'entrée, sortie, ...).
 
