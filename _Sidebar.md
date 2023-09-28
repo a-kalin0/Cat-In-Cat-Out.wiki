@@ -28,6 +28,7 @@
    - [Frontend](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#frontend)
    - [DB](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#db)
    - [Techno intégrée](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#techno-intégrée)
+   - [Techno intégrée](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#caméra)
    - [Capteurs](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#capteurs)
    - [Électronique](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#électronique)
    - [Serveurs](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#serveurs)
