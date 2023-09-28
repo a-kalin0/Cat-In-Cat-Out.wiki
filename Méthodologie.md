@@ -28,7 +28,7 @@ Nous avons choisi Trello pour sa simplicité d'utilisation ainsi que son design 
 
 ## Gestionnaire de temps : Clockify
 
-
+[Lien du Dashboard](https://app.clockify.me/dashboard)
 
 
 
