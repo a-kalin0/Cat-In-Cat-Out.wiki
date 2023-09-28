@@ -50,6 +50,8 @@ Le capteur d'obstacle pourrait être placé de manière à surveiller l'ouvertur
 
 
 # Électronique 
+## Matériaux pour coque
+**Besoin :**
 
 # Serveurs
 
