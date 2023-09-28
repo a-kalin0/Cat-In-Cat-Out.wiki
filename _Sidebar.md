@@ -1,6 +1,7 @@
 # Table des matières
 
 0. [Infos de base et Liens](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#home)
+   - [Infos Importantes](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#infos-importantes)
    - [Membres du groupe](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#membres-du-groupe)
    - [Idée du projet](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#idée-du-projet)
    - [Résumé des activités](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki#résumé-des-activités-des-membres-du-groupe)
