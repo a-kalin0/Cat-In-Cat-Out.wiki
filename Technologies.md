@@ -13,11 +13,13 @@ Avantages de nodes.js
 
 # Frontend
 
-Choix du langage et justification : 
+Choix du langage et justification : Python. Ayant une contrainte de temps (3 mois) et ayant besoin de maitriser rapidement un langage simple, populaire et utile pour tous les aspects de notre projet, Python est le langage le plus approprié pour notre contexte car on travaillera avec un seul langage pour le backend et le frontend. Dès lors, il nous sera plus simple de programmer notre webapp et on pourra aisément la tester via des tests unitaires, des tests d'intégration et des tests end-to-end. 
 
-Choix du framework et justification : 
+Choix du framework et justification : Django. 
 
 Comparaison avec d'autres langages et frameworks existants : 
+
+Avis de Mr Dubruille : Lorsque nous avons demandé à Mr Dubruille si notre choix technologique pour le développement en frontend et backend était possible, il nous a répondu que oui si le frontend n'était pas trop gourmand en calculs de données ou en interactions clients. C'est excellent pour nous car notre webapp consiste simplement en de l'affichage de données traités côté backend.
 
 # DB
 
