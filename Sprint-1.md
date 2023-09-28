@@ -4,6 +4,9 @@ Effectué le 21/09. Le groupe à décidé de focaliser ce meeting sur la prépar
 
 # Daily Scrum Meeting
 
+Nous communiquons au travers discord et occasionnellement en présentiel durant la semaine. Chaque "découverte" est annoncée au préalable sur discord, puis notée dans le wiki si elle est bien envisageable.
+Les meeting de quart de sprint sont organisés le lundi ou mardi, en fonction de l'horaire de cours de membre, afin de mettre en commun les avancements fait pendant le weekend et préparer la semaine.
+
 # Sprint Review
 
 # Sprint Retrospective
