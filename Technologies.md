@@ -28,11 +28,12 @@ Maria Db ou DB intégrée à la plateforme d'hébergement
 # Caméra
 Nous avons choisis d'utiliser 2 caméra afin de pouvoir voir les rentrée et sortie du chat. Il y aurait donc 2 caméra : une à l'extérieur de la maison et une à l'intérieur.
 
-Voici différents types de caméras que nous pourrions utiliser:
+Voici la caméra que nous comptons utiliser:
 
-* [Mini Camera Espion WiFi IP Cachee sans Fil Full HD 1080P Enregistreur, Micro Nanny Cam de Surveillance avec Vision Nocturne Infrarouge et Detection de Mouvement, Interieur/Exterieur](https://www.amazon.com.be/Enregistreur-Surveillance-Infrarouge-Detection-Mouvement/dp/B09JHS9BCM/ref=sr_1_5?keywords=mini%2Bcamera%2Bde%2Bsurveillance%2Bexterieur&qid=1695826805&sr=8-5&th=1)
-* [ShuY Mini caméra espion 1080p sans fil, Wi-Fi, avec vision nocturne, détection de mouvement, caméra de surveillance pour intérieur ou extérieur](https://www.amazon.com.be/Mini-détection-mouvement-surveillance-intérieur/dp/B0BVBM37KH/ref=sr_1_5?crid=26DI300VHL1LG&keywords=petite+caméra&qid=1695849030&sprefix=petite+caméra%2Caps%2C76&sr=8-5)
-* [Mini Camera Espion Enregistreur,MHDYT Full HD 1080P Magnetic Spy Cam sans Fil Nanny Caméra Cachée avec Détection de Mouvement et Vision Nocturne, Interieur/Exterieur Micro Camera Surveillance](https://www.amazon.com.be/Enregistreur-MHDYT-Détection-Mouvement-Surveillance/dp/B07Z5PT3KD/ref=sr_1_9?keywords=mini+caméra+espion+sans+fil+extérieur&qid=1695887702&sr=8-9)
+* [Module caméra v3 Raspberry Pi](https://www.kubii.com/fr/accessoires-officiels-raspberry-pi/3878-1690-module-camera-v3-raspberry-pi-3272496313699.html#/angle-grand_angle_120)
+
+Pour le connecter au Rasbery Pi, nous devrions utiliser ce cable:
+[Nappe pour Caméra Pi Zero](https://www.kubii.com/fr/cables-adaptateurs-convertisseurs/1830-cable-pour-camera-pi-zero-edition-kubii-3272496006768.html)
 
 # Capteurs
 Pour le capteur on pourrait partir sur soit un capteur de mouvement, soit sur un capteur d'obstacle
