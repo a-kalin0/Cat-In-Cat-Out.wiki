@@ -7,7 +7,7 @@ Les réunions en distanciel se feront via teams ou discord selon l'avancée du p
 
 # Ambiance dans le groupe
 
-L'ambiance est agréable et très friendly
+Le groupe est soudé et la connaissance de chacun est un avantage car on peut facilement s'entraider si il y a des difficultés. De plus, en dehors des cours, nous communiquons beaucoup sur nos différentes avancées. 
 
 # Outils utilisés
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
