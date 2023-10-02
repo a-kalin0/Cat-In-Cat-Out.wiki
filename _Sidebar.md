@@ -32,7 +32,7 @@
    - [Techno intégrée](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#techno-intégrée)
    - [Caméra](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#caméra)
    - [Capteurs](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#capteurs)
-   - [Microcontrôleur](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#capteurs)
+   - [Microcontrôleur](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#microcontrôleur)
    - [Électronique](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#électronique)
    - [Serveurs](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#serveurs)
    - [Outils DevOps](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#outils-devops)
