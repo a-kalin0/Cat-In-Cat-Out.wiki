@@ -50,6 +50,31 @@ Le capteur de mouvement pourrait être utilisés pour détecter quand un animal 
 Le capteur d'obstacle pourrait être placé de manière à surveiller l'ouverture de la chatière, et lorsqu'un chat passe à travers l'ouverture, le capteur détecte le mouvement et envoie cette information à notre système.
 - [Capteur de proximité Infrarouge – FC 51 – Arduino](https://mataucarre.fr/index.php/2017/05/24/capteur-de-proximite-infra-rouge-fc-51-arduino/)
 
+# Microcontrôleur
+
+[Arduino Nano 33 IoT](https://store.arduino.cc/products/arduino-nano-33-iot) VS [Raspberry Pi Zero 2W](https://www.kubii.com/fr/cartes-raspberry-pi/3455-raspberry-pi-zero-2-w-5056561800004.html)
+
+Avantages de l'Arduino Nano 33 IoT
+* Taille est compacte, il est petit et léger, ce qui le rend idéal pour notre projet 
+* Il a une consommation d'énergie faible ce qui est intéressant étant donné que notre projet demandera à être alimenté pendant plusieurs heures voir jours.
+* On peut le programmer en MicroPython, ce qui est fort avantageux pour nous qui l'avons déjà utilisé.
+* Il est plus cher que le Raspberry.
+
+Désavantages de l'Arduino Nano 33 IoT
+* Sa puissance de calcul est limitée par rapport au Raspberry Pi, ce qui rendra le traitement des données et des images plus complexe.
+* Il ne dispose pas de port prévu pour une caméra ce qui demandera d'installer des modules complémentaires ainsi rendant la tâche plus compliquée.
+
+Avantages du Raspberry Pi Zero 2W
+* Puissance de calcul plus élevée que le Nano 33 IoT.
+* Il peut également être programmé en MicroPython.
+* Dispose d'un port pour caméra ce qui rend la manipulation des images plus accessible.
+
+Désavantages du Raspberry Pi Zero 2W
+* Taille plus grande.
+* Consommation d'énergie plus élevée.
+
+Nous avons décidé de choisir le Raspberry Pi Zero 2W dû à ses avantages qui sont plus importants pour mener à bien le plus rapidement notre projet. 
+
 
 # Électronique 
 ## Matériaux pour coque
