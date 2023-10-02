@@ -34,7 +34,15 @@ Voici la caméra que nous comptons utiliser:
 
 [Module caméra v3 Raspberry Pi](https://www.kubii.com/fr/accessoires-officiels-raspberry-pi/3878-1690-module-camera-v3-raspberry-pi-3272496313699.html#/angle-grand_angle_120)
 
-Pour le connecter au Rasbery Pi, nous devrions utiliser ce cable:
+Elle a plusieurs avantages:
+* présence  d'un mode HDR pour capturer des photos et vidéos nettes et détaillée
+* capteur 12 mégapixel (5 MP sur d'autres caméras)
+* angle de vision de 120° en plus de 75° qui est le standard (75° ailleurs seulement)
+* Autofocus à détection de phase (PDAF) pour une mise au point rapide  : important pour prendre des clichés nettes du chat et pouvoir traiter les images capturées.
+
+Son poids est un des seuls désavatange : 4,3g
+
+Pour la connecter au Rasbery Pi, nous devrions utiliser ce cable:
 
 [Nappe pour Caméra Pi Zero](https://www.kubii.com/fr/cables-adaptateurs-convertisseurs/1830-cable-pour-camera-pi-zero-edition-kubii-3272496006768.html)
 
