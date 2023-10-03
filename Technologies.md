@@ -91,8 +91,11 @@ Nos contraintes pour le choix de cette batterie est qu'elle doit être la plus p
 Nous avons choisis de prendre la [batterie externe 20000mAh PD 3.0 / QC 4.0](https://www.kubii.com/fr/batteries-piles/3298-1303-batterie-externe-20000mah-pd-30-qc-40-3272496306196.html#/couleur-noir).
 
 # Électronique 
-## Matériaux pour coque
+## Matériaux pour coque ==> PETG ou ABS
 **Besoin :**
+## Logiciel de modélisation coque ==> Onshape ou Freecad
+
+## Système fixation ==> Collant double face , ventouse.
 
 # Serveurs
 
