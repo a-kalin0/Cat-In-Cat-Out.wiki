@@ -47,16 +47,19 @@ Pour la connecter au Rasbery Pi, nous devrions utiliser ce cable:
 [Nappe pour Caméra Pi Zero](https://www.kubii.com/fr/cables-adaptateurs-convertisseurs/1830-cable-pour-camera-pi-zero-edition-kubii-3272496006768.html)
 
 # Capteurs
-Pour le capteur on pourrait partir sur soit un capteur de mouvement, soit sur un capteur d'obstacle
+En ce qui concerne le capteur, nous sommes parti sur le [capteur d'obstacle FC 51](https://www.otronic.nl/fr/module-infrarouge-devitement-dobstacles-hw-201.html)
 
-**1. Capteur de mouvement :** 
-Le capteur de mouvement pourrait être utilisés pour détecter quand un animal passe devant la chatière.
-- [Comment utiliser le capteur de mouvement PIR HC-SR501 avec Arduino](https://www.volta.ma/comment-utiliser-le-capteur-de-mouvement-pir-hc-sr501-avec-arduino/arduino/)
-- [Vidéo youtube sur comment fonctionne le capteur HC-SR501](https://www.youtube.com/watch?v=-Xi34RErYUk&ab_channel=Lasdi)
+On la choisi pour plusieurs raison : 
 
-**2. Capteur d'obstacle :**
-Le capteur d'obstacle pourrait être placé de manière à surveiller l'ouverture de la chatière, et lorsqu'un chat passe à travers l'ouverture, le capteur détecte le mouvement et envoie cette information à notre système.
-- [Capteur de proximité Infrarouge – FC 51 – Arduino](https://mataucarre.fr/index.php/2017/05/24/capteur-de-proximite-infra-rouge-fc-51-arduino/)
+- Il est compatible avec le microcontrôleur qu'on a choisi (le Raspberry Pi Zero 2W)
+- Le capteur peut mesurer une distance entre 2-30 cm ce qui est suffisant pour notre projet
+- Le capteur ne consomme pas beaucoup en terme d'énergie entre 3.3V et 5V selon l'usage
+- Le poids du capteur est très léger moins de 10 grammes
+- Le capteur a une taille compacte, environ 4.5 cm de longueur, 1.4 cm de largeur et 0.9 cm de hauteur
+
+Code pour connecter le capteur d'obstacle FC 51 au microcontrôleur :
+
+[Capteur de proximité Infrarouge – FC 51 – Raspberry PI](https://mataucarre.fr/index.php/2017/05/24/capteur-de-proximite-infra-rouge-fc-51-raspberry-pi/)
 
 # Microcontrôleur
 
