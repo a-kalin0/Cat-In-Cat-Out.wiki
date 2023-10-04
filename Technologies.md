@@ -95,7 +95,12 @@ Nous avons choisis de prendre la [batterie externe 20000mAh PD 3.0 / QC 4.0](htt
 
 # Électronique 
 ## Matériaux pour coque ==> PETG ou ABS
-**Besoin :**
+Matériaux | solidité | compatible imprimante | prix | post-traitement | écologique 
+--------- | -------- | --------------------- | ---- | --------------- | ----------
+PLA | cassant/peu résistant | oui | 23 euros/kg | facile | éco-sourcé(amidon/maïs)
+PETG | solide/flexible | oui | 28 euros/kg | faisable | non
+ABS | très solide/pas flex | oui mais compliqué  | 23 euros/kg | difficile(via acétone) | non
+
 ## Logiciel de modélisation coque ==> Onshape ou Freecad
 
 ## Système fixation ==> Collant double face , ventouse.
