@@ -107,11 +107,12 @@ PLA | cassant/peu résistant | oui | 23 euros/kg | facile | éco-sourcé(amidon/
 PETG | solide/flexible | oui | 28 euros/kg | faisable | non
 ABS | très solide/pas flex | oui mais compliqué  | 23 euros/kg | difficile(via acétone) | non
 
-==> PLA vs PETG : * Le PLA est trop cassant et fragile au possible chocs aux quotidien alors que le PETG est solide et un peu flexible.
-                  * Le PLA est de source écologique et est biodégradable dans certaines condition alors que le PETG ne l'est pas.
-                  * Le PLA est un peu moins cher mais le désavantage de la faible solidité est un facteur décisif sur sa disqualification.
-                  ==> PETG GAGNE
-==> PETG vs ABS : * 
+PLA vs PETG : 
+* Le PLA est trop cassant et fragile au possible chocs aux quotidien alors que le PETG est solide et un peu flexible.
+* Le PLA est de source écologique et est biodégradable dans certaines condition alors que le PETG ne l'est pas.
+* Le PLA est un peu moins cher mais le désavantage de la faible solidité est un facteur décisif sur sa disqualification.
+  ==> PETG GAGNE
+PETG vs ABS : 
 
 ## Logiciel de modélisation coque ==> Onshape
 
