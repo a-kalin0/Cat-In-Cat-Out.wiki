@@ -94,14 +94,26 @@ Nos contraintes pour le choix de cette batterie est qu'elle doit être la plus p
 Nous avons choisis de prendre la [batterie externe 20000mAh PD 3.0 / QC 4.0](https://www.kubii.com/fr/batteries-piles/3298-1303-batterie-externe-20000mah-pd-30-qc-40-3272496306196.html#/couleur-noir).
 
 # Électronique 
-## Matériaux pour coque ==> PETG ou ABS
+## Matériaux pour coque 
+* On a besoin d'une coque résistante aux chocs, pas nécessairement résistant à l'environnement car le module est en intérieur.
+* Il faut que l'on puisse l'imprimer le plus aisément avec une imprimante Creality Ender 3.
+* Réduire le coût sans rechigner sur la solidité.
+* Un matériaux éco-responsable serait un plus.
+* Mieux si facilité de retouche en post-traitement.
+
 Matériaux | solidité | compatible imprimante | prix | post-traitement | écologique 
 --------- | -------- | --------------------- | ---- | --------------- | ----------
 PLA | cassant/peu résistant | oui | 23 euros/kg | facile | éco-sourcé(amidon/maïs)
 PETG | solide/flexible | oui | 28 euros/kg | faisable | non
 ABS | très solide/pas flex | oui mais compliqué  | 23 euros/kg | difficile(via acétone) | non
 
-## Logiciel de modélisation coque ==> Onshape ou Freecad
+==> PLA vs PETG : * Le PLA est trop cassant et fragile au possible chocs aux quotidien alors que le PETG est solide et un peu flexible.
+                  * Le PLA est de source écologique et est biodégradable dans certaines condition alors que le PETG ne l'est pas.
+                  * Le PLA est un peu moins cher mais le désavantage de la faible solidité est un facteur décisif sur sa disqualification.
+                  ==> PETG GAGNE
+==> PETG vs ABS : * 
+
+## Logiciel de modélisation coque ==> Onshape
 
 ## Système fixation ==> Collant double face , ventouse.
 
