@@ -121,7 +121,7 @@ PETG vs ABS :
 
   ==> PETG GAGNE : on a toujours une bonne solidité aux chocs et 
 
-### On choisis le PETG comme matériaux d'impression 3d.
+ **On choisis le PETG comme matériaux d'impression 3d.**
 
 ## Logiciel de modélisation coque
 * On a besoin d'un logiciel n'ayant pas une grosse barrière de difficulté pour commencer à modéliser.
