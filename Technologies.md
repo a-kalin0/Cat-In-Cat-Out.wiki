@@ -112,7 +112,9 @@ PLA vs PETG :
 * Le PLA est de source écologique et est biodégradable dans certaines condition alors que le PETG ne l'est pas.
 * Le PLA est un peu moins cher mais le désavantage de la faible solidité est un facteur décisif sur sa disqualification.
   ==> PETG GAGNE
+
 PETG vs ABS : 
+* 
 
 ## Logiciel de modélisation coque ==> Onshape
 
