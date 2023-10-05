@@ -115,8 +115,9 @@ PLA vs PETG :
 
 PETG vs ABS : 
 * Les deux filaments sont très solide, l'ABS est plus résistant aux chocs et le PETG est un peu flexible.
-* L'ABS est difficile à l'impression et demande de la préparation, il faut prévoir de rater plusieurs impression.
-* 
+* L'ABS est difficile à l'impression et demande du paramétrage complexe, il faut prévoir de rater plusieurs impressions.
+* Le PETG est plus accessible et facile d'impression et ne demande pas beaucoup de paramétrage complexe.
+  ==> PETG GAGNE : on a toujours une bonne solidité aux chocs et 
 
 ## Logiciel de modélisation coque ==> Onshape
 
