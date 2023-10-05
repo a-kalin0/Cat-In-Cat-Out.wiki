@@ -123,7 +123,13 @@ PETG vs ABS :
 
 ### On choisis le PETG comme matériaux d'impression 3d.
 
-## Logiciel de modélisation coque ==> Onshape
+## Logiciel de modélisation coque
+* On a besoin d'un logiciel n'ayant pas une grosse barrière de difficulté pour commencer à modéliser.
+* Le logiciel devrait permettre de faciliter le travail en équipe.
+* Il doit être optimiser pour faire du modeling de pièce mécaniques/industrielles
+* Qu'il soit utilisable gratuitement sans mettre des battons dans les roues avec des fonctionnalités utiles bloquées.
+
+
 
 ## Système fixation ==> Collant double face , ventouse.
 
