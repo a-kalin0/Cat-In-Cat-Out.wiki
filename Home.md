@@ -57,7 +57,7 @@ Tatiana Saragossi|X| | | |X||X|
 
 ## Gestionnaire de tâches
 
-* [Gestionnaire de tâches](https://trello.com/invite/b/Y6bwspzj/ATTI0e7b06d49bc402d895128ebce090eb140A1114AA/cico)
+* [Gestionnaire de tâches]()
 
 ## Gestionnaire de temps
 
