@@ -13,7 +13,7 @@ Les meeting de quart de sprint sont organisés le lundi ou mardi, en fonction de
 
 # Sprint Retrospective
 
-POUR MIEUX COMPRENDRE 
+Sprint Retrospective : [Lien](https://ephec.sharepoint.com/:x:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/G02_Int%C3%A9gration-2023_Resume-activites_Retrospective.xlsx?d=w372bf428ddeb4132b25767812c9dd23e&csf=1&web=1&e=hK8eoF)
 
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/c619bea2-71bc-420e-92a7-4fc9f066e85e)
