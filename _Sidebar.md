@@ -80,7 +80,6 @@
     - [Aspects du projet à mettre en valeur](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/A-mettre-en-avant#aspects-du-projet-à-mettre-en-valeur)
 16. [Manuel d'installation](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Manuel-d'installation)
     - [Installation](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Manuel-d'installation#installation)
-    - [Readme ?](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Manuel-d'installation#readme-)
 17. [Ressources - Bibliographie](https://github.com/a-kalin0/Projet-Integration/wiki/Bibliographie)
 18. [Résumé personnels](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Résumés-personnels)
 19. [US personnelles](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/US-personelles)
