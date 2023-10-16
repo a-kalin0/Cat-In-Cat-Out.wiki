@@ -25,6 +25,8 @@
 5. [Sprints](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprints)
    - [Sprint 1](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprint-1)
    - [Sprint 2](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprint-2)
+   - [Sprint 3](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprint-3)
+   - [Sprint 4](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Sprint-4)
 6. [Technologies](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies)
    - [Backend](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#backend)
    - [Frontend](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Technologies#frontend)
