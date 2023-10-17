@@ -101,10 +101,6 @@ Nous avons décidé de choisir le Raspberry Pi Zero 2W dû à ses avantages qui 
 
 # Alimentation
 
-Nous avons décidé de choisir une batterie externe rechargeable. Il y en aurait 2 pour que l'une puisse se charger pendant que l'autre est utilisée.
-Nos contraintes pour le choix de cette batterie est qu'elle doit être la plus petite possible étant donné la taille de notre projet et avoir également une grande capacité pour permettre que le dispositif soit en marche le plus longtemps possible. Sans oublier le prix car l'utilisateur devra en avoir 2 et on veut rendre notre dispositif le plus accessible à ce niveau.
-
-Nous avons choisis de prendre la [batterie externe 20000mAh PD 3.0 / QC 4.0](https://www.kubii.com/fr/batteries-piles/3298-1303-batterie-externe-20000mah-pd-30-qc-40-3272496306196.html#/couleur-noir).
 
 # Électronique 
 ## Matériaux pour coque 
