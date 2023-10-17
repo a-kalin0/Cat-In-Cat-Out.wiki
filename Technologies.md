@@ -47,19 +47,32 @@ Pour la connecter au Rasbery Pi, nous devrions utiliser ce cable:
 [Nappe pour Caméra Pi Zero](https://www.kubii.com/fr/cables-adaptateurs-convertisseurs/1830-cable-pour-camera-pi-zero-edition-kubii-3272496006768.html)
 
 # Capteurs
-En ce qui concerne le capteur, nous sommes parti sur le [capteur d'obstacle FC 51](https://www.otronic.nl/fr/module-infrarouge-devitement-dobstacles-hw-201.html)
+En ce qui concerne le capteur perpendiculaire au sol, nous sommes parti sur le [capteur d'obstacle FC 51](https://www.otronic.nl/fr/module-infrarouge-devitement-dobstacles-hw-201.html) pour le capteur perpendiculaire aux sol car on a pas besoin d'une grande distance pour ce capteur là.
 
 On la choisi pour plusieurs raison : 
 
 - Il est compatible avec le microcontrôleur qu'on a choisi (le Raspberry Pi Zero 2W)
-- Le capteur peut mesurer une distance entre 2-30 cm ce qui est suffisant pour notre projet
-- Le capteur ne consomme pas beaucoup en terme d'énergie entre 3.3V et 5V selon l'usage
+- Le capteur peut mesurer une distance entre 2-30 cm ce qui est suffisant pour comme capteur perpendiculaire 
+- Le capteur ne consomme pas beaucoup en terme d'énergie et fonctionne en 3.3V et 5V selon l'usage
 - Le poids du capteur est très léger moins de 10 grammes
 - Le capteur a une taille compacte, environ 4.5 cm de longueur, 1.4 cm de largeur et 0.9 cm de hauteur
 
 Code pour connecter le capteur d'obstacle FC 51 au microcontrôleur :
 
-[Capteur de proximité Infrarouge – FC 51 – Raspberry PI](https://mataucarre.fr/index.php/2017/05/24/capteur-de-proximite-infra-rouge-fc-51-raspberry-pi/)
+[Capteur de proximité Infrarouge – FC 51 – Raspberry PI](https://mataucarre.fr/index.php/2017/05/24/capteur-de-proximite-infra-rouge-fc-51-raspberry-pi)
+
+
+***
+
+Le deuxième capteurs dans l'angle de la caméra qui devra allumer la caméra sera le [PIR Mini Sensor](https://www.parallax.com/product/pir-mini-sensor).
+
+- Il est compatible avec le Raspberry Pi Zero 2W
+- Distance jusqu'à 3.65 m
+- 100 degré d'angle de détection
+- Dimension adapté a notre petit module ( 3cm , 1cm , 1cm)
+- Voltage compatible (2.7 - 6 V)
+
+
 
 # Microcontrôleur
 
