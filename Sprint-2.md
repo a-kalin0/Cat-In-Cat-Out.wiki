@@ -4,7 +4,7 @@ Auteur: Arthur Kalinowska
 
 
 
-# Daily Scrum Meeting
+# Sprint Meeting
 
 
 
