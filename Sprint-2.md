@@ -47,6 +47,14 @@ Lucas
 * rechercher le type de trafic qui passe
 * aider prochainement pour la modelisation 3D
 
+Autres points important discutés en réunion:
+* Chacun choisit une US qu'il veut réaliser
+* Arthur aime l'US 18 à 21
+* On créé une adresse mail pour le site
+* Olivia : est interessé par US 25-26
+* Tatiana interessée par l'US sur le système de fixation
+* Django a un système de testing integré : se renseigné
+
 # Sprint Review
 
 # Sprint Retrospective
