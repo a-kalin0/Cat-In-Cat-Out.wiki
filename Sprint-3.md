@@ -39,6 +39,50 @@ Auteur:
 
 # Daily Scrum Meeting
 
+## Sprint meeting 24/10/2023
+-------------------------------
+
+- Olivia :
+
+. fait : Avancement formation django.
+
+         Recherche de simulation .
+
+         Maquette des pages de l'animal.
+
+- Arthur :
+
+. fait : Compréhension du code, création de sa branche.
+
+         Pour jeudi système de mail envoyé depuis le site et gestion de compte.
+
+- Lucas:
+
+. fait : Gérer le git et procédure pour gérer la db .
+
+         Début sécurisation avec django.
+
+- Carlos :
+
+. fait: travail sur la page utilisateurs sur base des maquettes.
+
+- Tatiana :
+
+. fait : Contacter client vétérinaire .
+
+         Pour jeudi avancer formation 3d
+
+- Antoine :
+
+. fait : Achat et réception première parties des pièces.
+
+         Recherche alimentation.
+
+         Pour jeudi commencer modélisation et peut-être traitement d'image.
+
+- Antony :
+
+. fait : Recherche simu Proteus
 
 
 # Sprint Review
