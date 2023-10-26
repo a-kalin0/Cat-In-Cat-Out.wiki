@@ -19,8 +19,7 @@ Date|Eléments discutés | Questions préparées| Feedback du client |
 19/09/23 | Explications du projet | aucunes| Elle est interessé par le projet
 04/10/23 à 16h40| Explications du projet + demande si le projet l'intéresse | Elle est d'acord mais aimerait en savoir plus.
 04/10/23 à 20h | Explication plus en détail du projet + réponse aux questions de la cliente | <html><ul><li>Combien de chatière?</li><li>combien de chats possède-elle?</li></ul></html>
-
-à venir | à venir | à venir 
+05/10/23 | Questions à poser aux client + ré-explication du projet de manière plus complètes| <html><ul><li> Quand serait-elle disponible pour les futures réunions |Toujours de participer au projet? </li></ul></html>
 à venir | à venir | à venir 
                           
 
