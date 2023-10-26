@@ -9,7 +9,7 @@ Avantages de Django:
 
 Avantages de nodes.js
 * Possibilité de traiter des requêtes en asynchrone, ce qui n'est pas une priorité dans notre cas, car la cible est réduite de base.
-*
+* Orienté single page application, qui est un très grand avantage quand la page est fort dynamique. Nous comptons faire un site simple, donc cet avantage ne serait pas utilisé a son plein potentiel
 
 # Frontend
 
@@ -23,7 +23,7 @@ Avis de Mr Dubruille : Lorsque nous avons demandé à Mr Dubruille si notre choi
 
 # DB
 
-Maria Db ou DB intégrée à la plateforme d'hébergement
+Nous utilisons la DB interne à Django, sqlite.
 
 # Techno intégrée
 
