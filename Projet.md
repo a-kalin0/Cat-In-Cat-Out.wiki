@@ -31,3 +31,4 @@ Notre projet a pour objectif d'être accessible de par son prix bon marché et a
 
 Contrainte de temps: le projet doit être fini pour décembre, on doit donc vite se former et coder des US.
 Contrainte matérielle: le projet doit être faisable avec un budget raisonnable dans le cadre d'un projet de cours, c'est à nous de bien réfléchir sur les matériaux ainsi que leurs avantages et leurs inconvénients.
+Contrainte d'espace : le mvp doit s'adapter à tout type de chattière.
