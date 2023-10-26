@@ -59,22 +59,13 @@
       Sources Vidéos
    </summary>
 
-- source 1
-- https://www.scaler.com/topics/django/nodejs-vs-django/
-- source 3
-- https://radixweb.com/blog/django-vs-nodejs#Overview
-- source 5
-- source 6
-- source 7 
-- source 8 
-- source 9 
-- source 10
-
-</details>
 
 - Teaching Tech. (2022, 26 juillet). Selecting a free 3D CAD option - 3D design for 3D printing PT1 [Vidéo]. YouTube. https://www.youtube.com/watch?v=XHzOzxCQ7MU
 
 - The Dumbfounds. (2018, 22 novembre). Django Testing Tutorial - What is testing ?  # 1 [Vidéo]. YouTube. https://www.youtube.com/watch?v=qwypH3YvMKc
 
 - Kondo, H. (2022, 17 novembre). PETG vs ABS (filaments 3D) : quelles différences ?  All3DP. https://all3dp.com/fr/2/petg-vs-abs-filament-impression-3d-comparaison/#:~:text=Alors%20que%20la%20plupart%20des,survivra%20%C3%A0%20l%27eau%20bouillante.
+
+</details>
+
 
