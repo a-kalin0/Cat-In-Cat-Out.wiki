@@ -3,10 +3,11 @@
 ## Schémas de fonctionnement 
 
 ## Schémas réseaux
+###schéma physique
 
 ![Diagramme_logique_](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/419653cf-ab7b-487e-93e1-a8401ebb07f3)
 
-
+Les données collectées par la caméra et les capteurs vont être envoyés à l'application web via le serveur web.
 ## Schémas électronique
 
 ## Schémas DB
