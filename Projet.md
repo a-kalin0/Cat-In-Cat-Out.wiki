@@ -26,6 +26,8 @@ Page de FAQ
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/9882022b-2565-4d4e-841b-88e0bea5f030)
 Page de commande
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/0f420878-4f4d-4b95-a6b0-6dd61dd6f7b6)
+Page de contact
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/83cba60c-04c1-4b4e-8c69-b9cd19c52b6b)
 
 </details>
 
