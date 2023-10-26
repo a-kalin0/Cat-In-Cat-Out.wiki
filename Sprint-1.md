@@ -19,6 +19,8 @@ Les meeting de quart de sprint sont organisés le lundi ou mardi, en fonction de
 
 28/9
 
+
+```
 Autheur: Lucas
 
 Olivia a terminé ses TT
@@ -84,6 +86,7 @@ opencv pour detection d'image, mais installer ça sur raspberry est difficile, d
 
 la parite intégration est finie
 
+```
 # Sprint Review
 
 # Sprint Retrospective
