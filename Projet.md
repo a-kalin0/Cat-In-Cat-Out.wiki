@@ -17,6 +17,16 @@ Le client désire un accessoire qui s'accroche à sa chatière facilement, qui f
 
 <details>
 <summary>Maquettes Du Site Web</summary>
+
+Page d'accueil
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/7d392363-2890-4aaf-ac2c-e8ad21232e08)
+Page de connexion
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/69f93183-4d18-45f6-ac2d-4b5c4df3772e)
+Page de FAQ
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/9882022b-2565-4d4e-841b-88e0bea5f030)
+Page de commande
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/0f420878-4f4d-4b95-a6b0-6dd61dd6f7b6)
+
 </details>
 
 <details>
