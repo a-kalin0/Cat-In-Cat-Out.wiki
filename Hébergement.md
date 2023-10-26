@@ -1,28 +1,28 @@
 # Choix de l'hébergement 
 
 ## 1. Facilité d'Utilisation :
-Digital Ocean est réputé pour son interface utilisateur intuitive et son panneau de contrôle facile à naviguer, ce qui permet même aux utilisateurs moins expérimentés de mettre en place et de gérer des serveurs virtuels (droplets) sans difficulté.
+Digital Ocean se distingue par sa plateforme conviviale, facilitant ainsi la gestion des ressources et la configuration des services, même pour les membres de notre équipe moins familiers avec les environnements cloud.
 
 ## 2. Tarification Transparente et Abordable :
-Les tarifs de Digital Ocean sont clairs et prévisibles, avec des plans qui débutent à des prix très compétitifs. Ceci est particulièrement avantageux pour un projet comme le nôtre, où la maîtrise du budget est essentielle.
+Avec des plans tarifaires clairs et compétitifs, Digital Ocean nous permet de maîtriser notre budget tout en bénéficiant de services de haute qualité, un aspect crucial pour la réussite et la pérennité de notre projet. En plus, on dispose du GitHub Student Pack, ce qui nous donne $200 dollars en crédits pour utiliser lors de notre projet.
 
 ## 3. Performance et Fiabilité :
-Digital Ocean offre des serveurs virtuels performants et fiables, ce qui est crucial pour assurer un service ininterrompu et réactif aux utilisateurs de l'application web de suivi des animaux.
+La stabilité et la réactivité des serveurs de Digital Ocean sont des atouts indéniables pour assurer une expérience utilisateur optimale et un fonctionnement sans interruption de notre application de suivi.
 
 ## 4. Évolutivité :
-À mesure que le projet grandit et que le nombre d'utilisateurs augmente, les ressources peuvent être facilement ajustées pour répondre à la demande croissante. Digital Ocean facilite l'évolutivité des ressources, permettant ainsi au système de s'adapter et de rester performant.
+À mesure que notre projet se développe et attire de nouveaux utilisateurs, la flexibilité de Digital Ocean en matière de ressources nous permet d'ajuster nos capacités en fonction des besoins, assurant ainsi une performance constante.
 
 ## 5. Large Gamme de Services :
-Digital Ocean offre une large gamme de services et de solutions qui peuvent être intégrés au projet, y compris des bases de données gérées, du stockage, et des solutions de mise en réseau, permettant une intégration harmonieuse et une gestion centralisée des ressources.
+L'accès à un large éventail de services et de solutions intégrées facilite la mise en œuvre de notre architecture, optimise les flux de travail et centralise la gestion des ressources.
 
 ## 6. Communauté et Ressources :
-La communauté active de Digital Ocean et la multitude de tutoriels et de guides disponibles sont une ressource précieuse pour l'équipe de développement, aidant à résoudre rapidement les problèmes et à mettre en œuvre les meilleures pratiques.
+La présence d'une communauté active et la disponibilité de ressources éducatives constituent un support précieux pour notre équipe de développement, favorisant la résolution rapide des problèmes et l'adoption des meilleures pratiques.
 
 ## 7. Emplacements des Data Centers :
-Avec des data centers situés dans le monde entier, Digital Ocean permet de choisir l'emplacement géographique le plus proche des utilisateurs finaux, réduisant ainsi la latence et améliorant la vitesse de l'application.
+La répartition géographique des centres de données de Digital Ocean nous permet de minimiser la latence et d'améliorer la rapidité d'accès à notre application, un avantage significatif pour nos utilisateurs finaux.
 
 ## 8. Engagement envers la Sécurité :
-Digital Ocean prend la sécurité très au sérieux, fournissant des fonctionnalités et des protocoles pour protéger les serveurs et les données, ce qui est essentiel pour un projet manipulant des informations liées aux animaux de compagnie et à leur localisation.
+La sécurité étant au cœur de nos préoccupations, l'engagement de Digital Ocean en matière de protection des données et des infrastructures renforce la confiance en la robustesse de notre solution.
 
 # Configuration de l'hébergement
 
