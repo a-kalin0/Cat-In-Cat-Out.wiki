@@ -33,9 +33,9 @@ Pour le gestionnaire de temps nous sommes parti sur Clokify :
 [Lien du Dashboard](https://app.clockify.me/dashboard)
 
 
-## Outils de communication et de partage : Discord
+## Outils de communication et de partage
 
-
+Nous utilisons Discord pour communiquer
 
 _[IDE, extensions, test, etc...]_
 
