@@ -161,7 +161,54 @@ la parite intégration est finie
 ```
 # Sprint Review
 
+Très peu d'avancement, la review ne correspondant pas a ce qui est attendu d'une sprint review.
+
 # Sprint Retrospective
+
+```
+Sprint Retrospective 08-10-2023
+
+scribe : sprint 1 -> Arthur
+
+==> Remplissage de l'excel du sprint retrospective 1 
+
+==> Migration de gestionnaire de tâches de trello à github project
+
+==> Discussion interne dans le groupe (par ordre alphabétique) 
+
+- Iglesias Carlos : Bon feeling mais comme chacun a fait ses trucs de son côté c'était dur de savoir les avancements ==> Réunions courtes de 10 minutes par jours pour savoir les avancées. Notifier les avancements dès qu'il y en a et pas attendre les sprints meetings (Lucas). 
+
+- Iv Anthony : Bon feeling. Point négatif : même chose que Carlos. 
+
+- Kalinowska Arthur : Mitigé. Problèmes de communication (beaucoup d'interruptions). Même point de vue que Carlos et Anthony 
+
+- Kinnen Olivia : Communication ==> Tour de table sans interruption en se mordant la langue. Pas assez d'initiatives prises (==> formations, recherches, travaux) ==> Ne pas hésiter à communiquer. Positif : personne n'a et ne désertera le groupe. On veut tous réussir ce cours 
+
+- Moens Pennewaert Antoine : Négatif -> initiatives (même point de vue qu'Olivia). Communication -> idem que Carlos, Anthony, Arthur et Olivia. Positif : Groupe soudé. 
+
+- Pironet Lucas : Positif -> organisation bien meilleure que les groupes que l'année passée, plus pro. Aspects négatifs déjà bien expliqués par les autres membres du groupe (communication, interruptions !!!). Pour les US -> Plus efficace qu'une personne s'occupe du reformatage des US ? Dans l'ensemble, bon espoir
+
+- Saragossi Tatiana : Bonne entente, même longueur d'onde, on veut tous réussir. Bon équilibre au nniveau de la répartition des rôles. Points négatifs idem que les autres ==> Proposition : quand on discute, se déconnecter des écrans et ne pas faire des sous groupes dans le groupe
+
+==> Sprint planning pour le sprint 2 
+
+Commandes : Antoine paye tout 
+
+Trucs à faire pour les 2 prochaines semaines : 
+
+1. Avancer sur le site web ==> Pages principales, texte, etc. + backend 
+2. Avoir tout le matériel 
+3. Avancer dans la conception des schémas et autres 
+4. Faire les maquettes
+5. 
+
+Prochain scribe : Tatiana
+
+Prochain scrum master : Arthur
+
+Prochain modérateur de parole : Carlos
+```
+
 
 Sprint Retrospective : [Lien](https://ephec.sharepoint.com/:x:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/G02_Int%C3%A9gration-2023_Resume-activites_Retrospective.xlsx?d=w372bf428ddeb4132b25767812c9dd23e&csf=1&web=1&e=hK8eoF)
 
