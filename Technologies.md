@@ -129,11 +129,11 @@ PETG vs ABS :
 
 ## Système fixation ==> Collant double face , ventouse.
 
-# Serveurs
+<!-- # Serveurs -->
 
-# Outils DevOps
+<!-- # Outils DevOps -->
 
-# Outils Testing
+<!-- # Outils Testing -->
 
 <!-- # ... -->
 
