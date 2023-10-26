@@ -10,7 +10,6 @@ Les réunions qui sera distanciel se feront via Teams ou Discord selon l'avancé
 Le groupe est soudé et la connaissance de chacun est un avantage car on peut facilement s'entraider si il y a des difficultés. De plus, en dehors des cours, nous communiquons beaucoup sur nos différentes avancées. 
 
 # Outils utilisés
-_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
 
 ## Git 
