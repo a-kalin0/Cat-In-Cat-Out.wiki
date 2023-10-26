@@ -28,6 +28,15 @@ Page de commande
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/0f420878-4f4d-4b95-a6b0-6dd61dd6f7b6)
 Page de contact
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/83cba60c-04c1-4b4e-8c69-b9cd19c52b6b)
+Page d'inscription
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/c2ac033f-f282-4888-8403-9fb278b8da10)
+Page de réservation
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/c30b6914-efca-41de-a4b3-8441dcbc65ef)
+Page de profil
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/2d10af71-e554-4511-8103-5b7cb8ae59ba)
+Page d'ajout d'un chat
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114411228/ef7acfab-a60b-46f2-9100-d17d38605cca)
+
 
 </details>
 
