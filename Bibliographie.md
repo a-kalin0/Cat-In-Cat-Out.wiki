@@ -7,15 +7,6 @@
 - https://www.scaler.com/topics/django/nodejs-vs-django/
 - source 3
 - https://radixweb.com/blog/django-vs-nodejs#Overview
-- source 5
-- source 6
-- source 7 
-- source 8 
-- source 9 
-- source 10
-
-</details>
-
 - Django. (s. d.). Django Project. https://docs.djangoproject.com/en/4.2/topics/auth/default/
 
 - PETG vs ABS : Quel filament choisir ?  (s. d.). Filimprimante3D. https://www.filimprimante3d.fr/pages/petg-vs-abs#2285/classic/
@@ -57,6 +48,10 @@
 - Castiglione, C. (2020, 28 avril). 10 sites Web célèbres construits avec Python. New. https://learn.onemonth.com/fr/10-sites-web-celebres-construits-avec-python/
 
 - Yegulalp, S. (2023, 5 juillet). 3 Python Web frameworks for beautiful front ends. InfoWorld. https://www.infoworld.com/article/3700689/3-python-web-frameworks-for-beautiful-front-ends.html
+
+
+
+</details>
 
 
 
