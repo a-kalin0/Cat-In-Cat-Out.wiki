@@ -3,8 +3,10 @@
       Sources Internet
    </summary>
 
-- https://www.scaler.com/topics/django/nodejs-vs-django/
-- https://radixweb.com/blog/django-vs-nodejs#Overview
+- Mittal, I. (2023, 16 mars). Node.js vs Django, Which one is better for web development ? - Scaler topics. Scaler Topics. https://www.scaler.com/topics/django/nodejs-vs-django/
+
+- Patadiya, J.-. (2023, 22 mai). Django vs Node.js - What’s the difference ? (Pros and Cons). Radixweb. https://radixweb.com/blog/django-vs-nodejs#Overview
+
 - Django. (s. d.). Django Project. https://docs.djangoproject.com/en/4.2/topics/auth/default/
 
 - PETG vs ABS : Quel filament choisir ?  (s. d.). Filimprimante3D. https://www.filimprimante3d.fr/pages/petg-vs-abs#2285/classic/
