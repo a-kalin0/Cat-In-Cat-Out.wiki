@@ -84,6 +84,52 @@ Auteur:
 
 . fait : Recherche simu Proteus
 
+## Sprint meeting 26/10/2023
+-------------------------------
+
+- Olivia :
+
+. fait : Maquette page profil chat.
+
+         Continuer foramtion django.
+
+
+- Arthur :
+
+. fait : Envoi de mail.
+
+         Travail sur la modification et suppression d'un compte.
+
+- Lucas:
+
+. fait : Recherche et travail sécu django.
+
+         Travail sur la page de profil.
+
+- Carlos :
+
+. fait: Travail page profil.
+
+        Expérimentation avec les modals.
+
+        Travail page de paramètres.
+
+- Tatiana :
+
+. fait : Formation modélisation 3D.
+
+         Discussion avec vétérinaire.
+
+- Antoine :
+
+. fait : Formation modélisation 3D.
+
+         Réception des pièces.
+
+- Antony :
+
+. fait : Modélisation 3d formation.
+
 
 # Sprint Review
 
