@@ -4,6 +4,9 @@
 
 ## Schémas réseaux
 
+![Diagramme_logique_](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/419653cf-ab7b-487e-93e1-a8401ebb07f3)
+
+
 ## Schémas électronique
 
 ## Schémas DB
