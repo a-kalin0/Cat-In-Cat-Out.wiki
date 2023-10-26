@@ -161,7 +161,7 @@ la parite intégration est finie
 ```
 # Sprint Review
 
-Très peu d'avancement, la review ne correspondant pas a ce qui est attendu d'une sprint review.
+Très peu d'avancement, la review ne correspondant pas a ce qui est attendu d'une sprint review. Il est impératif qu'on commence des US et qu'on retravaille le backlog.
 
 # Sprint Retrospective
 
