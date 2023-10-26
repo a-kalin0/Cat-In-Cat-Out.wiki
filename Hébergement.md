@@ -1,6 +1,6 @@
 # Choix de l'hébergement 
 
-1. Facilité d'Utilisation :
+## 1. Facilité d'Utilisation :
 Digital Ocean est réputé pour son interface utilisateur intuitive et son panneau de contrôle facile à naviguer, ce qui permet même aux utilisateurs moins expérimentés de mettre en place et de gérer des serveurs virtuels (droplets) sans difficulté.
 
 2. Tarification Transparente et Abordable :
