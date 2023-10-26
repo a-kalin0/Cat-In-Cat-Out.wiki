@@ -3,9 +3,7 @@
       Sources Internet
    </summary>
 
-- source 1
 - https://www.scaler.com/topics/django/nodejs-vs-django/
-- source 3
 - https://radixweb.com/blog/django-vs-nodejs#Overview
 - Django. (s. d.). Django Project. https://docs.djangoproject.com/en/4.2/topics/auth/default/
 
