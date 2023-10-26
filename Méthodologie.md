@@ -2,8 +2,8 @@
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
 
-Nous organiserons une réunion en présentiel durant nos heures creuses le lundi ou le mardi à l'Open Lab.
-Les réunions en distanciel se feront via teams ou discord selon l'avancée du projet et nous communiquerons essentiellement sur discord.
+Nous organiserons une réunion en présentiel durant nos heures creuses le lundi ou le mardi à l'OpenLab.
+Les réunions qui sera distanciel se feront via Teams ou Discord selon l'avancée du projet et nous communiquerons essentiellement sur discord.
 
 # Ambiance dans le groupe
 
@@ -12,27 +12,28 @@ Le groupe est soudé et la connaissance de chacun est un avantage car on peut fa
 # Outils utilisés
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
+
 ## Git 
 
+On est parti sur une branche 'dev' et sur cette branche chaque membre du groupe aura sa propre brache 'dev' qui développera des fonctionnalités, une fois une fonctionnalité fonctionnel il mergera vers la branche 'dev'. Quand on aura pas mal de fonctionnalités, on mergera vers la branche "main".
 
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114412816/861c0108-3b7d-4c22-8ba4-041021528e09)
 
-## Gestionnaire de tâches : Trello
+## Gestionnaire de tâches : Github Project
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
-Nous avons choisi Trello pour sa simplicité d'utilisation ainsi que son design qui est plus attrayant que Github project.
+Nous avons commencé à utiliser Trello dans un premier temps mais nous sommes passé sur Github Project pour tout centraliser sur Github, permettre a associer chaque US à une issues et ainsi une autre personne pourra review plus facilement l'issue.
 
-[Lien du Trello](https://trello.com/invite/b/Y6bwspzj/ATTI426238fc840ed9679ff96eb1675737dd324711D2/cico)
-
-
+[Lien du Github Project](https://github.com/users/a-kalin0/projects/1)
 
 ## Gestionnaire de temps : Clockify
 
+Pour le gestionnaire de temps nous sommes parti sur Clokify :
 [Lien du Dashboard](https://app.clockify.me/dashboard)
 
 
-
-## Outils de communication et de partage : Discord.
+## Outils de communication et de partage : Discord
 
 
 
@@ -41,7 +42,6 @@ _[IDE, extensions, test, etc...]_
 ## Autres outils
 
 
-
 # Qualité du code
 
-
+Pour la qualité du code, on utilise le Linter dans PyCharm et Visual Studio Code.
