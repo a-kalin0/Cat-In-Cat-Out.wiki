@@ -37,8 +37,6 @@ Pour le gestionnaire de temps nous sommes parti sur Clokify :
 
 Nous utilisons Discord pour communiquer
 
-_[IDE, extensions, test, etc...]_
-
 ## Autres outils
 
 
