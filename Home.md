@@ -24,14 +24,13 @@ Tatiana Saragossi | tatianaephec |  |
 
 ## Idée du projet
  
-La raison du projet est:
-* d'aider les possesseurs d'animaux de compagnie (chat ou chien) à savoir quand leur animal est à la maison ou dehors.
-* de récolter des données sur l'animal (heure d'entrée, sortie, ...).
+Le projet a pour objectif : 
+* D'offrir un soutien aux propriétaires d'animaux domestiques, (nous avons visé les chats en particulier) en leur fournissant des informations précises concernant la présence de leur animal à l'intérieur ou à l'extérieur de la maison.
+* De collecter des données détaillées sur l'activité de l'animal, incluant les heures d'entrée et de sortie.
 
-Le système consisterai en un accessoire constitué de deux modules à placer sur une chatière classique, un en dehors et un autre à l'intérieur. 
-Les modules enverraient des informations à une webapp sur laquelle l'utilisateur accéderait à aux informations reçue sur les animaux enregistrés ou non enregistrer sur base de la couleur de leur pelage.
+Afin d'y parvenir, le système s'appuie sur un dispositif composé d'un module qui doivent doit être installé dans une chatière traditionnelle à l'intérieur. Il communiquera des informations à un site web, permettant ainsi à l'utilisateur d'accéder et de consulter les données recueillies sur son animal, qu'il soit identifié ou non, en se basant sur son pelage.
 
-Le but est de rendre plus accessible le suivi de son animal en pouvant transformer une chatière classique en chatière "connectée" sans gros frais.
+L'ambition finale du projet est de simplifier le suivi des animaux de compagnie (dans notre cas précis, les chats) en transformant une chatière ordinaire en une version "connectée", et ce, sans engendrer de coûts importants pour l'utilisateur. Ce qui permettrait de la rendre accessible à un plus grand nombre d'utilisateur et éviter notamment un gaspillage pour les personnes qui possèderaient déjà une chatière simple.
 
 ## Résumé des activités des membres du groupe
 
