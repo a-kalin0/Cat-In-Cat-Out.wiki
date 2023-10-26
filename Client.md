@@ -7,6 +7,7 @@ Le profil type de l'utilisateur cible est une personne qui possède un ou plusie
 # Réunions avec le client
 
 1. Organisation des interactions avec le client
+
 Notre première client (qui s'est désisté par la suite car elle ne comptait plus acheter de chatière) a dialogué avec nous par messenger. A ce moment-là, les informations échangées ne nécessitait pas une réunion par visio-conférence.
 
 Avec notre client définitif, Tatiana a d'abord fait un rapide appel vidéo par Watshapp afin de voir si elle était intéressée par notre projet. Nous avons ensuite plannifié une réunion par vidéo-conférence réunissant tous le groupe et la cliente afin que tout le monde puisse poser des questions à la cliente.
