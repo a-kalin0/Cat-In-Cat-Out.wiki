@@ -15,13 +15,13 @@ Digital Ocean offre des serveurs virtuels performants et fiables, ce qui est cru
 ## 5. Large Gamme de Services :
 Digital Ocean offre une large gamme de services et de solutions qui peuvent être intégrés au projet, y compris des bases de données gérées, du stockage, et des solutions de mise en réseau, permettant une intégration harmonieuse et une gestion centralisée des ressources.
 
-# 6. Communauté et Ressources :
+## 6. Communauté et Ressources :
 La communauté active de Digital Ocean et la multitude de tutoriels et de guides disponibles sont une ressource précieuse pour l'équipe de développement, aidant à résoudre rapidement les problèmes et à mettre en œuvre les meilleures pratiques.
 
-# 7. Emplacements des Data Centers :
+## 7. Emplacements des Data Centers :
 Avec des data centers situés dans le monde entier, Digital Ocean permet de choisir l'emplacement géographique le plus proche des utilisateurs finaux, réduisant ainsi la latence et améliorant la vitesse de l'application.
 
-# 8. Engagement envers la Sécurité :
+## 8. Engagement envers la Sécurité :
 Digital Ocean prend la sécurité très au sérieux, fournissant des fonctionnalités et des protocoles pour protéger les serveurs et les données, ce qui est essentiel pour un projet manipulant des informations liées aux animaux de compagnie et à leur localisation.
 
 # Configuration de l'hébergement
