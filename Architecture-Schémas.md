@@ -21,6 +21,12 @@
 
 # Conception de la DB
 
+usercico: la table crée par django pour gerer les profils
+usersettings: table qui stocke les reglages d'un utilisateur (notifications, préférences, customisation, etc)
+devicerecords: table ui stocke ce que chaque module enregistre, le passage, l'heure, si l'animal est un chat reconnu ou inconnu
+trigger_animal: si l'animal qui a déclenché (to trigger) le module est un chat reconnu, quel chat est-il, cette table est nécessaire, car on est dans une association 0-1
+cats: table qui stocke les chats, leur propriétaire et leurs détails
+
 # API 
 
 ## Documentation de l'API
