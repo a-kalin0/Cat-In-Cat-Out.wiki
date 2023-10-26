@@ -23,7 +23,7 @@ Avis de Mr Dubruille : Lorsque nous avons demandé à Mr Dubruille si notre choi
 
 # DB
 
-Nous utilisons la DB interne à Django, sqlite.
+Nous utilisons la DB interne à Django, sqlite. Afin de minimiser les applications tierces, dans l'objectif de permettre l'implémentation rapide et simple du site.
 
 # Techno intégrée
 
