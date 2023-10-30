@@ -17,7 +17,7 @@ Anthony Iv | Antho3004 |  |
 Arthur Kalinowska | a-kalin0 |  | 
 Olivia Kinnen | o-kinnen |  | 
 Antoine Moens Pennewaert | Fire-Aspect | |
-Lucas Pironet | PirLucas | | #62
+Lucas Pironet | PirLucas | |
 Tatiana Saragossi | tatianaephec |  | 
 
 
