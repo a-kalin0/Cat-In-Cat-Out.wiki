@@ -15,7 +15,8 @@ Les données collectées par la caméra et les capteurs vont être envoyés via 
 
 ## Schémas UML
 
-![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/7bb61072-eeca-4a3c-8b36-1acfc0297ceb)
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/93054207/81aa74ab-4ddc-4df9-a049-bd12ec2520c9)
+
 
 ## ...
 
