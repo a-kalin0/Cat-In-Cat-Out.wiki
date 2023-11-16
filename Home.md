@@ -17,7 +17,7 @@ Anthony Iv | Antho3004 |  |
 Arthur Kalinowska | a-kalin0 |  | 
 Olivia Kinnen | o-kinnen |  | 
 Antoine Moens Pennewaert | Fire-Aspect | |
-Lucas Pironet | PirLucas | |
+Lucas Pironet | PirLucas | | [US03](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/62)
 Tatiana Saragossi | tatianaephec |  | 
 
 
