@@ -2,6 +2,10 @@
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+
+Les US perso seront testée, car ce sont les seules ou la mise en place de test vaut réellement la peine.
+
+Les tests unitaires seront réalisés grâce  aux fonctionnalités de tests inclues dans django, afin d'éviter un maximum des problèmes de compatibilités et augmenter la rapidité de pise en place.
 # Tests unitaires et code coverage : Bilan
 
 [A indiquer : 
