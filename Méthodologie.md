@@ -1,44 +1,49 @@
 # Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Nous organiserons une réunion en présentiel durant nos heures creuses le lundi ou le mardi à l'OpenLab où nous mettons en commun tout ce chaque personne a eu faire depuis la dernière fois avec démo si possible.
+Nous avons 2 équipes, celle du code du site et celle de l'électronique, les réunions propres à chaque groupe et qui ne nécessite pas la présence de tout le monde se feront généralement en distanciel via notre serveur discord.
 
-Nous organiserons une réunion en présentiel durant nos heures creuses le lundi ou le mardi à l'OpenLab.
-Les réunions qui sera distanciel se feront via Teams ou Discord selon l'avancée du projet et nous communiquerons essentiellement sur discord.
+# Organisation du travail
 
-# Ambiance dans le groupe
+## Pratiques mises en place 
 
-Le groupe est soudé et la connaissance de chacun est un avantage car on peut facilement s'entraider si il y a des difficultés. De plus, en dehors des cours, nous communiquons beaucoup sur nos différentes avancées. 
+Nous avons décidé d'assigner le rôle de Scrum Master et de Scribe par ronde en changeant à chaque sprint afin que tout le monde endosse un rôle un moment donnée et d'alléger le travail de tous pour se focaliser sur son travail.
+Lors de chaque réunion nous faisons un tour de table où chacun parle librement et ce n'est qu'à la fin que le Scrum Master fait un bilan pendant que le Scribe note tout ce qui a été dit.
 
-# Outils utilisés
+## Outils pour communiquer et travailler
 
+* Outil de communication : Serveur Discord
 
-## Git 
+* Gestionnaire de tâches : [Github Project](https://github.com/users/a-kalin0/projects/1)
+
+Nous avons commencé à utiliser Trello dans un premier temps mais nous sommes passé sur Github Project pour tout centraliser sur Github, permettre a associer chaque US à une issues et ainsi une autre personne pourra review plus facilement l'issue.
+
+* Gestionnaire de temps : [Clockify](https://app.clockify.me/dashboard)
+
+## Consignes de sécurité
+
+Les informations privées du code sont stockées dans un fichier .env afin qu'il ne soit pas visible dans le code.
+Pour ce qui est du matériel nous veillons à ce que chaque pièce soit bien dans son emballage après chaque utilisation afin de minimiser les risques.
+
+## Gérer le matériel
+
+Une ronde est mise en place où chaque membre de l'équipe de l'électronique se retrouve à ramener le matériel chez lui afin de pouvoir avancer dans sa tâche assignée. Hormis ça plusieurs réunions en présentiel sont mise en place où l'équipe se retrouve pour bosser sur le matériel tout ensemble en présentiel.
+
+# Organisation du code 
+
+## Linter utilisé
+
+Blabla
+
+## Références ou paramétrages utilisés
+
+Blabla
+
+# Utilisation de git
 
 On est parti sur une branche 'dev' et sur cette branche chaque membre du groupe aura sa propre brache 'dev' qui développera des fonctionnalités, une fois une fonctionnalité fonctionnel il mergera vers la branche 'dev'. Quand on aura pas mal de fonctionnalités, on mergera vers la branche "main".
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114412816/861c0108-3b7d-4c22-8ba4-041021528e09)
 
-## Gestionnaire de tâches : Github Project
-
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
-
-Nous avons commencé à utiliser Trello dans un premier temps mais nous sommes passé sur Github Project pour tout centraliser sur Github, permettre a associer chaque US à une issues et ainsi une autre personne pourra review plus facilement l'issue.
-
-[Lien du Github Project](https://github.com/users/a-kalin0/projects/1)
-
-## Gestionnaire de temps : Clockify
-
-Pour le gestionnaire de temps nous sommes parti sur Clokify :
-[Lien du Dashboard](https://app.clockify.me/dashboard)
 
 
-## Outils de communication et de partage
-
-Nous utilisons Discord pour communiquer
-
-## Autres outils
-
-
-# Qualité du code
-
-Pour la qualité du code, on utilise le Linter dans PyCharm et Visual Studio Code.
