@@ -53,7 +53,7 @@
    - [API](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Architecture-Schémas#api)
    - [Configurations](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Architecture-Schémas#configurations)
    - [Déploiement de l'application](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Architecture-Schémas#déploiement-de-lapplication)
-   - [Autres trucs intéressants](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Architecture-Schémas#autre-fonctionnement-intéressant)
+   - [Autre fonctionnement intéressant](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Architecture-Schémas#autre-fonctionnement-intéressant)
 9. [Testing](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing)
    - [Présentation globale](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#présentation-globale-des-tests)
    - [Tests unitaires + code coverage](https://github.com/a-kalin0/Projet-Integration/wiki/Collaboration-Implémentation-Outils#Ambiance-dans-le-groupe](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Testing#tests-unitaires-et-code-coverage--bilan))
