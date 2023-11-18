@@ -1,7 +1,7 @@
-# Vidéo du projet
+# Vidéo 
 
 Blabla
 
-# Screenshots du projet 
+# Screenshots 
 
 Blabla
