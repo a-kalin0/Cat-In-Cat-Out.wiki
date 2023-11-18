@@ -16,11 +16,19 @@ Les tests unitaires seront réalisés grâce  aux fonctionnalités de tests incl
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
 ]
 
+Blabla
+
 # Tests d'intégration : Bilan 
+
+Blabla
 
 # Tests end-to-end : Bilan 
 
+Blabla
+
 # Tests physiques : Bilan
+
+Blabla
 
 # Bilan général des tests
 
@@ -31,6 +39,8 @@ _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+
+Blabla
 
 
 
