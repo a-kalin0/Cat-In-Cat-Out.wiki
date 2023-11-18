@@ -42,6 +42,7 @@ Page d'ajout d'un chat
 
 <details>
 <summary>Modélisation 3D du MVP</summary>
+Blabla
 </details>
 
 # Objectif / valeur ajoutée du projet pour le client 
