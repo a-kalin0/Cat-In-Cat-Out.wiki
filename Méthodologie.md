@@ -40,7 +40,7 @@ Nous utilisons VS Code et PyCharm comme environnement de développement.
 - HTML Format comme linter pour le code HTML et JS
 
 ### PyCharm :
-blabla
+- Linter par défaut
 
 ## Références ou paramétrages utilisés
 
@@ -51,7 +51,8 @@ blabla
 - Intégration GitHub pour faire du Git 
 
 ### PyCharm : 
-blabla
+- Aucune extension
+- Git bash pour gérer git
 
 # Utilisation de git
 
