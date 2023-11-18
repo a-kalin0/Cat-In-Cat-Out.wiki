@@ -1,1 +1,1 @@
-Ce point sera réalisé via un questionnaire en ligne donc un peu la flemme d'ajouter du contenu.
+Ce point sera réalisé via un questionnaire en ligne.
