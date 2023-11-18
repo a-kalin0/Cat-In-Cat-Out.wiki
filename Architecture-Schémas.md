@@ -2,7 +2,11 @@
 
 ## Schéma de fonctionnement 
 
+Blabla
+
 ## Schéma réseaux
+
+Blabla
 
 ### Schéma physique
 
@@ -12,16 +16,23 @@ Les données collectées par la caméra et les capteurs vont être envoyés via 
 
 ### Schéma logique
 
+Blabla
+
 ## Schéma électronique
 
+Blabla
+
 ## Schéma DB
+
+Blabla
 
 ## Schéma UML
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/93054207/81aa74ab-4ddc-4df9-a049-bd12ec2520c9)
 
-
 # Structure de l'application
+
+Blabla
 
 # Conception de la DB
 
@@ -33,8 +44,16 @@ Les données collectées par la caméra et les capteurs vont être envoyés via 
 
 # API 
 
+Blabla
+
 # Configurations
+
+Blabla
 
 # Déploiement de l'application
 
+Blabla
+
 # Autre fonctionnement intéressant
+
+Blabla
