@@ -31,13 +31,27 @@ Une ronde est mise en place où chaque membre de l'équipe de l'électronique se
 
 # Organisation du code 
 
+Nous utilisons VS Code et PyCharm comme environnement de développement.
+
 ## Linter utilisé
 
-Blabla
+### VS Code : 
+- Le linter par défaut pour Python
+- HTML Format comme linter pour le code HTML et JS
+
+### PyCharm :
+blabla
 
 ## Références ou paramétrages utilisés
 
-Blabla
+### VS Code : 
+- Github Copilot qui est parfois très utile pour la création automatique de certaines lignes de code
+- Git Graph pour avoir un aperçu des branches locales et remotes dans lesquelles on travaille
+- SQLite Viewer pour avoir accès à la DB et pouvoir la modifier
+- Intégration GitHub pour faire du Git 
+
+### PyCharm : 
+blabla
 
 # Utilisation de git
 
