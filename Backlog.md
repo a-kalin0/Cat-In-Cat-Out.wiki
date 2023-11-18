@@ -10,7 +10,7 @@
 * [US1.4.2 : En tant qu'utilisateur, je veux pouvoir me connecter a mon compte](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=41199158)
 * [US03 : En tant qu'utilisateur, je veux avoir accès a un historique des entrées et sorties de tout mes chat dès ma connexion, afin d'avoir un aperçu rapide du comportement de mes chats](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=42959249)
 * [US04 : En tant qu'utilisateur, je veux voir une distinction claire entre les entrées et les sorties pour comprendre facilement le type de mouvement.](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=40919860)
-* [US 1.5 : En tant qu'utilisateur, j'aimerais avoir une page pour réserver le produit](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=40920837]
+* [US 1.5 : En tant qu'utilisateur, j'aimerais avoir une page pour réserver le produit](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=40920837)
 * [US32 : En tant qu'utilisateur, j'aimerai pouvoir enregistrer un nouveau chat dans mon profil](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=42756551)
 * [US34 : En tant qu'utilisateur, je souhaite pouvoir télécharger une photo de mon nouveau chat pour l'associer à son profil.](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=40920318)
 
