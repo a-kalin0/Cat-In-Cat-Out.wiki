@@ -1,5 +1,8 @@
 # Déploiement du projet
 
+Blabla
 
-# Application du principe Devops et CI/CD
+# Devops et CI/CD
+
+Blabla
 
