@@ -2,6 +2,9 @@
 
 ## Biens à protéger
 
+La base de données
+Les échanges entre le serveur et l'utilisateur
+le site web
 
 ## Risques
 
@@ -11,11 +14,17 @@
   - et quel impact de l'attaque qui résulterait de cette menace.  
 voir ci-dessus
 
-
+usurpation:
+vol de données:
 
 ## Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+
+
+usurpation: système de session avec id unique et aléatoire, donc aucune information n'est incluse dedans. Une vérification de l'adresse IP est effectuée en cas de vol de l'identifiant
+
+vol de données: https sera mis en place pour chiffrer les données transportées
 
 ## Suivi de la sécurisation
 
