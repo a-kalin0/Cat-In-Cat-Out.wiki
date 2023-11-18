@@ -72,7 +72,7 @@
     - [Mise en place](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Hébergement#mise-en-place)
 12. [Déploiement et Devops](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Déploiement-et-Devops)
     - [Déploiement du projet](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Déploiement-et-Devops#déploiement-du-projet)
-    - [Devops](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Déploiement-et-Devops#application-du-principe-devops-et-cicd)
+    - [Devops & CI/CD](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/Déploiement-et-Devops#application-du-principe-devops-et-cicd)
 13. [GDPR](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/GDPR)
     - [Cadre légal](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/GDPR#cadre-légal)
     - [Contraintes légales](https://github.com/a-kalin0/Cat-In-Cat-Out/wiki/GDPR#contraintes-légales)
