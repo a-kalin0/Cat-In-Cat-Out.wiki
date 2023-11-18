@@ -1,14 +1,10 @@
-# Cadre légal
-
-Blabla
-
-# Contraintes légales
+# Réflexions
 
 ## DB
 
 * On doit pouvoir supprimer toutes données associées à un utilisateur
 
-## Mise en oeuvre de ces contraintes
+# Mesures
 
 ## DB
 
