@@ -26,4 +26,8 @@ La sécurité étant au cœur de nos préoccupations, l'engagement de Digital Oc
 
 # Configuration de l'hébergement
 
+Blabla
+
 # Mise en place 
+
+Blabla
