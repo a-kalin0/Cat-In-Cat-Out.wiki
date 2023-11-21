@@ -15,7 +15,7 @@ Nom | Pseudo Github | US personelle implémentée
 Carlos Iglesias Garcia | iglesias1602  | [US32](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/20)
 Anthony Iv | Antho3004   | 
 Arthur Kalinowska | a-kalin0   | 
-Olivia Kinnen | o-kinnen   | [TT06](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190046)
+Olivia Kinnen | o-kinnen   | 
 Antoine Moens Pennewaert | Fire-Aspect  |
 Lucas Pironet | PirLucas  | [US03](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/62)
 Tatiana Saragossi | tatianaephec |   
