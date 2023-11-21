@@ -53,7 +53,7 @@
 
 ### 1. Analyse de la US individuelle
 
-[lien vers la description de la US dans le backlog](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190046)
+[lien vers la description de la US dans le backlog]
 
 ### 2. Présentation de la US individuelle
 
