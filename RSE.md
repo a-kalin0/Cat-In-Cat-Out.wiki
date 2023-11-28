@@ -35,3 +35,5 @@ Repenser : Le concept de chatière connectée, bien qu'il existe, demandait de r
 -Optimiser l'utilisation de la batterie du raspberry, afin de réduire sa consommation d'énergie
 
 ## Accessibilité numérique
+
+1) [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
