@@ -37,3 +37,6 @@ Repenser : Le concept de chatière connectée, bien qu'il existe, demandait de r
 ## Accessibilité numérique
 
 1) [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
+2) [1.4.4 Redimensionnement du texte](https://www.w3.org/TR/WCAG21/#resize-text)
+3) [1.4.10 Redistribution](https://www.w3.org/TR/WCAG21/#reflow) (pairé avec 1.4.4)
+4) [3.2.3 Navigation cohérente](https://www.w3.org/TR/WCAG21/#consistent-navigation)
