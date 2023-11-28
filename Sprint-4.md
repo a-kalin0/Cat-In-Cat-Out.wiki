@@ -98,6 +98,17 @@ Auteur: Anthony Iv
 - Va faire les commit/testing
 
 # Sprint Review
+**Présentation** : 
+- Présentation du graphique des entrées/sorties du chats
+- Présentation sur la modification/suppression d'un compte et le filtre sur l'historique
+- Présentation sur la modification/suppression d'un chat qui est enregistré sur un profil 
+
+**Remarque des professeurs** : 
+- Ajouter le fait de savoir qui a fait la modification/suppr d'un compte (dans la db)
+- Mettre dans les US, les tests
+- Si on met le openCV sur le Raspberry pi, risque d'avoir du chipotage mais à tester
+- Bonne idée, d'envoyer l'image et pas une vidéo au serveur
+- Pour les tests (électronique), c'est au cas par cas
 
 # Sprint Retrospective
 **Lucas** :
