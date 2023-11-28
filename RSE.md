@@ -26,4 +26,12 @@ Repenser : Le concept de chatière connectée, bien qu'il existe, demandait de r
 
 ## Green IT
 
+3 Actions que nous pouvons mettre en place dans notre projet:
+
+-Minimiser les échanges entre le raspberry et le serveur, ainsi que limiter le volume de données transporté.
+
+-Favoriser les pages dynamiques plutôt que de renvoyer toute une page pour une simple modification
+
+-Optimiser l'utilisation de la batterie du raspberry, afin de réduire sa consommation d'énergie
+
 ## Accessibilité numérique
