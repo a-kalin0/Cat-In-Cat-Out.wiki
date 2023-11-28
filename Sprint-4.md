@@ -73,10 +73,9 @@ Auteur: Anthony Iv
 - A travailler sur la connexion entre le Raspberry et serveur
 
 **Antoine** :
-- Une idée pour le traitement d'image mais pas 
-- Partir sur du Machine Learning mais avec le temps qui reste insuffisant
-- Trouver une solution avec opencv (des algo qui existe)
-- Divise sa US
+- Une idée pour le traitement d'image mais pas la meilleur solution, c'était de partir sur du Machine Learning mais avec le temps qui reste insuffisant
+- A trouver une solution avec opencv (des algo qui existe)
+- Divise sa US car il a remarqué que sa US était plus une Epic 
 
 **Olivia** :
 - Trouver la solution pour la caméra
@@ -118,10 +117,10 @@ Auteur: Anthony Iv
 - Donner son max même si la motivation était pas là (situation personnelle)
 
 **Carlos** :
-- Un peu de stressé aussi
+- Un peu de stressé aussi avec le temps qu'il reste
 
 **Anthony** :
-- Stresser avec les problèmes qu'on a eu avec l'élec
+- Stresser avec les problèmes qu'on a eu avec l'électronique
 
 **Tatiana** :
 - Stresser/agacé, Quand un problème est résolu, un autre problème vient
