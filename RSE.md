@@ -23,3 +23,7 @@ Repenser : Le concept de chatière connectée, bien qu'il existe, demandait de r
 * Réduction des déchets électroniques : Contre le gaspillage potentiel lié à l'achat de nouvelles chatières connectées. En transformant les chatières existantes en versions connectées, le projet contribue à la réduction des déchets électroniques et à la promotion de la durabilité environnementale.
 
 ## Démarche RSE
+
+## Green IT
+
+## Accessibilité numérique
