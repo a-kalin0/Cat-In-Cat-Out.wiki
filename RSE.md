@@ -8,8 +8,18 @@
 
 * Impact environnemental : Chaque année, un certain nombre de déchets électroniques sont jetées. La quantité mondiale de [déchets électroniques](https://datanews.levif.be/actualite/leurope-compte-le-plus-de-dechets-electroniques-par-habitant-au-monde/) aurait connu une hausse de 21 % ces cinq dernières années en Europe.
 
+## Les 3 R de l'économie circulaire
+
+Réduire : La chatière connectée vise a consommer moins de ressources pour des fonctionnalités similaire par rapport à une chatière connectée classique.
+
+Réutiliser : La chatière connectée visant à être adaptable à tout/un maximum de types de chatières, elle peut être réutilisée pour d'autre chatières si l'utilisateur n'en a plus besoin.
+
+Repenser : Le concept de chatière connectée, bien qu'il existe, demandait de remplacer une chatière existante. Le projet a repensé le problème en abandonnant la nécessité de remplacer la chatière.
+
 # Actions
 
 * Accessibilité financière : Rendre la technologie accessible à un plus grand nombre en transformant les chatières ordinaires en versions connectées sans engendrer de coûts importants pour les utilisateurs. Cela contribue à l'accès à la technologie pour une plus grande majorité des personnes, réduisant ainsi les barrières financières.
 
 * Réduction des déchets électroniques : Contre le gaspillage potentiel lié à l'achat de nouvelles chatières connectées. En transformant les chatières existantes en versions connectées, le projet contribue à la réduction des déchets électroniques et à la promotion de la durabilité environnementale.
+
+## Démarche RSE
