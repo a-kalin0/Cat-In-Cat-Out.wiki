@@ -24,6 +24,9 @@ Repenser : Le concept de chatière connectée, bien qu'il existe, demandait de r
 
 ## Démarche RSE
 
+Recherche de matériau
+Mode veille
+
 ## Green IT
 
 3 Actions que nous pouvons mettre en place dans notre projet:
