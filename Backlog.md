@@ -55,4 +55,6 @@
 * [TT07 : Je veux que le module soit minimaliste afin qu'il n'attire pas trop l'attention](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=40920366)
 * [TT08 : Je veux que le module puisse passer d'un état allumé à un mode veille](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190542)
 * [TT09 : Je veux pouvoir connecter le module à un wifi local](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44191037)
-* [TT10 : Je veux qu'un algorithme reconnait un chat et en dégage son empreinte chromatique dans des images fournies par le client lors de l'enregistrement d'un chat.](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/81)
+* [TT10 : Je veux qu'un algorithme reconnait un chat et en dégage son empreinte chromatique dans des images fournies par le client lors de l'enregistrement d'un chat.](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=45505404)
+* [TT11 : Je veux que lors lorsque le backend reçoit les données d'un passage depuis un module client, un algorithme de reconnaissance et de prise d'empreinte chromatique similaire à celui s'exécutant à l'enregistrement d'un chat traite les images reçues .](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=45505897)
+* [TT12 : Je veux que en backend, une comparaison est faite entre l'empreinte chromatique d'un chat détecté lors d'un passage et les empreintes des différents chats enregistrés sur un profil d'un client.](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=45510748)
