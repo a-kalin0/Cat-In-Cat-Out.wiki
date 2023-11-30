@@ -42,7 +42,15 @@ Page d'ajout d'un chat
 
 <details>
 <summary>Modélisation 3D du MVP</summary>
-Blabla
+Rasberry Pi zero 2 W recrée en 3d pour intégration dans la coque : 
+
+![Capture d'écran 2023-11-30 121156](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/93075494/ea3a77cc-6056-4f08-9e85-c40c9573477c)
+
+
+Blueprint du Raspberry pi zero 2 W : 
+![Pi zero 2 sketch Drawing 1](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/93075494/6bf3887a-891d-4d6b-b7a7-6f103467955e)
+
+
 </details>
 
 # Objectif / valeur ajoutée du projet pour le client 
