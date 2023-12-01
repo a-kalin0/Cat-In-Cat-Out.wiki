@@ -132,9 +132,12 @@ PETG vs ABS :
 * Faire que l'installation soit la plus facile et intuitive possible pour le client.
 * Il faut que le système puisse supporter le module avec une marge pour éviter les mouvements et rotations, dans le but de garder le module perpendiculaire à la surface de support et parallèle aux sol.
 
-  ==> Pour essayer de valider les critères ci-dessus et par faciliter de développement, on a choisit un système d'aimantation via des aimants rond avec surface adhésive en néodyme.
+  ==> Pour essayer de valider les critères ci-dessus et par faciliter de développement, on a choisit un système d'aimantation via des [aimants rond avec surface adhésive en néodyme](https://www.brico.be/fr/atelier-materiaux/quincaillerie/fixations/aimants/disque-magnetique-fix-o-moll-neodym-argent-12mm-6pcs/10095546).
 
 
+  * Une puissance magnétique capable de supporter 4kg par aimant, on en aura 2 intégrés à l'arrière du module et 2 que le client fixera sur la surface de support du module.
+  * Pas de placage au nickel ce qui rend les aimants en néodyme sujet à la corrosion. Mais dans notre cas les aimants seront dans un environnement sec à l'intérieur donc non sujet à l'eau et grande température (80°c pour que l'aimant perde en efficacité).
+  * Vu la force de tels aimants, un simple coup ou choc occasionnel ne devrait pas faire bouger le module.
 
 
 <!-- # Serveurs -->
