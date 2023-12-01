@@ -127,7 +127,15 @@ PETG vs ABS :
 
 
 
-## Système fixation ==> Collant double face , ventouse.
+## Système fixation 
+* Il faut que la méthode soit la plus flexible pour pouvoir s'adapter aux maximum de surfaces sur lesquelles le module pourrait être accroché.
+* Faire que l'installation soit la plus facile et intuitive possible pour le client.
+* Il faut que le système puisse supporter le module avec une marge pour éviter les mouvements et rotations, dans le but de garder le module perpendiculaire à la surface de support et parallèle aux sol.
+
+  ==> Pour essayer de valider les critères ci-dessus et par faciliter de développement, on a choisit un système d'aimantation via des aimants rond avec surface adhésive en néodyme.
+
+
+
 
 <!-- # Serveurs -->
 
