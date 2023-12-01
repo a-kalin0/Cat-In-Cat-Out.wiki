@@ -139,6 +139,11 @@ PETG vs ABS :
   * Pas de placage au nickel ce qui rend les aimants en néodyme sujet à la corrosion. Mais dans notre cas les aimants seront dans un environnement sec à l'intérieur donc non sujet à l'eau et grande température (80°c pour que l'aimant perde en efficacité).
   * Vu la force de tels aimants, un simple coup ou choc occasionnel ne devrait pas faire bouger le module.
 
+**Visualisation de la solution :**
+ 
+![fixation](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/93075494/436a1172-1d39-4911-a88d-050e5f79a715)
+
+
 
 <!-- # Serveurs -->
 
