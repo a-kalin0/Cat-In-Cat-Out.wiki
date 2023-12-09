@@ -8,8 +8,8 @@
 
 ## Risques
 
-- Usurpation : blabla
-- Vol de données : blabla
+- Usurpation : La page de profil du site est normalement accessible que par un utilisateur authentifié et lui présente des données propre. Une usurpation d'identité permettrait d'accéder a ces données.
+- Vol de données : Certains échanges entre frontend et backend/entre raspberry et serveur peuvent contenir des informations sensibles
 
 ## Contre-mesures
 
