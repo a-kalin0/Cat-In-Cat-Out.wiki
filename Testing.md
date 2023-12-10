@@ -1,10 +1,16 @@
 # Présentation globale des tests
 
-Les US perso seront testée, car ce sont les seules ou la mise en place de test vaut réellement la peine.
+Toutes les US perso seront testées, les autres US peuvent être testées en fonction du temps disponible, nous favorisons un projet pleinement fonctionnel avec le minimum de tests à un projet à moitié fonctionnel, mais bien testé.
 
-Les tests unitaires seront réalisés grâce  aux fonctionnalités de tests inclues dans django, afin d'éviter un maximum des problèmes de compatibilités et augmenter la rapidité de pise en place.
+Les tests unitaires seront réalisés grâce aux fonctionnalités de tests inclues dans django, afin d'éviter un maximum des problèmes de compatibilités et augmenter la rapidité de pise en place.
+
+Les tests d'intégrations seront effectués via postman
 
 # Tests unitaires et code coverage : Bilan
+
+2 Tests unitaires pour l'US 03
+Environs 70% de coverage
+vérification de l'existence du tableau pour des valeurs normales dans la db
 
 [A indiquer : 
 - le nombre de test, 
@@ -32,13 +38,9 @@ Blabla
 
 # Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+Il est indéniable que le projet aurais pu être d'avantage testé, mais en considérant le fait que seul 3-4 personnes modifiaient le code, la possibilité de nuire au fonctionnement d'un fonctionnalité d'un autre est assez faible, ou testable manuellement, facilement et rapidement.
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
-_[Lien vers le code de test produit par l'étudiant]_
-
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
 Blabla
 
