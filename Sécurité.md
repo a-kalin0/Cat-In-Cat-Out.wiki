@@ -19,6 +19,12 @@
 
 ## Contres mesures idéales
 
+## Failles connues et contre-mesures théoriques
+
+- Le serveur ne vérifie pas que c'est bien un raspberry qui envoie la requete post
+
+
+
 ## Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
