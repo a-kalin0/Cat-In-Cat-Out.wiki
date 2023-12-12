@@ -19,10 +19,14 @@
 
 ## Contres mesures idéales
 
+- Les identifiants/mots de passes devraient être chiffrés/hashés avant l'envois vers le serveur
+- D'autres paramètres que l'adresse IP devraient être vérifiés (langue du navigateur, etc)
+
 ## Failles connues et contre-mesures théoriques
 
 - Le serveur ne vérifie pas que c'est bien un raspberry qui envoie la requete post
-
+=>
+-
 
 
 ## Suivi de la sécurisation
