@@ -9,7 +9,9 @@ Les tests d'intégrations seront effectués via postman
 # Tests unitaires et code coverage : Bilan
 
 2 Tests unitaires pour l'US 03
+
 Environs 70% de coverage
+
 vérification de l'existence du tableau pour des valeurs normales dans la db
 
 [A indiquer : 
@@ -38,7 +40,7 @@ Blabla
 
 # Bilan général des tests
 
-Il est indéniable que le projet aurais pu être d'avantage testé, mais en considérant le fait que seul 3-4 personnes modifiaient le code, la possibilité de nuire au fonctionnement d'un fonctionnalité d'un autre est assez faible, ou testable manuellement, facilement et rapidement.
+Il est indéniable que le projet aurais pu être d'avantage testé, mais en considérant le fait que seul 3-4 personnes modifiaient le code, la possibilité de nuire au fonctionnement d'une fonctionnalité d'un autre est assez faible, ou du moins testable manuellement, facilement et rapidement.
 
 
 
