@@ -40,14 +40,7 @@
 
 ### 2. Présentation de la US individuelle
 
-[ lien vers la démo de la US qui fonctionne dans le projet sur teams avec dedans : 
-- une démo de la US qui fonctionne dans le projet
-- la US bien décrite dans le backlog
-- les tâches de la US dans le gestionnaire de tâches
-- les commits liés à la US dans le gestionnaire de code
-- Une explication technique détaillée du fonctionnement de la US
-(selon les cas : schémas techniques, fonctionnement et code frontend et backend, api utilisée, utilisation base de données, logique réseau, configuration, etc…)
-- ce qui a été mis en place pour tester ]
+[Lien URL](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/[UserStory_ArthurKalinowska.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_ArthurKalinowska.mp4?csf=1&web=1&e=iqCgP0)?csf=1&web=1&e=iqCgP0)
 
 # US perso OLIVIA KINNEN
 
@@ -57,14 +50,7 @@
 
 ### 2. Présentation de la US individuelle
 
-[ lien vers la démo de la US qui fonctionne dans le projet sur teams avec dedans : 
-- une démo de la US qui fonctionne dans le projet
-- la US bien décrite dans le backlog
-- les tâches de la US dans le gestionnaire de tâches
-- les commits liés à la US dans le gestionnaire de code
-- Une explication technique détaillée du fonctionnement de la US
-(selon les cas : schémas techniques, fonctionnement et code frontend et backend, api utilisée, utilisation base de données, logique réseau, configuration, etc…)
-- ce qui a été mis en place pour tester ]
+[Lien URL](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/[UserStory_OliviaKinnen.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_OliviaKinnen.mp4?csf=1&web=1&e=9pk6hR)?csf=1&web=1&e=9pk6hR)
 
 # US perso ANTOINE MOENS PENNEWAERT
 
@@ -91,7 +77,7 @@
 
 ### 2. Présentation de la US individuelle
 
-https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_LucasPironet.mp4?csf=1&web=1&e=hgCCLj
+[Lien URL](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_LucasPironet.mp4?csf=1&web=1&e=hgCCLj)
 
 # US perso TATIANA SARAGOSSI
 
