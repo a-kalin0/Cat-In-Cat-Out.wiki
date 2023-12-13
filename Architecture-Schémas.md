@@ -44,7 +44,27 @@ Blabla
 
 # API 
 
-Blabla
+Le site a été designé pour qu'un minimum de requêtes du client vers la DB soit possible, afin d'utiliser au maximum l'orm de django, ce qui assure une meilleure sécurité, mais certaines routes d'API vers la db on quand même été prévues, elles sont utiles pour ne pas avoir a rafraichir la page après l'obtention de données:
+
+'add_cat/'
+
+Recoit une requète POST qui permet d'ajouter un chat
+
+'get_cats/'
+
+Renvoie un json des chats de l'utilisateur actuellement connecté
+
+'get_cat_details/<str:catId>/'
+
+Renvoie un json avec le nom et l'image du chat avec l'id <catId>
+
+'delete_cat/<str:catId>/'
+
+Supprime le chat avec l'id <catId>
+
+'modify_cat/<str:catId>/'
+
+Recoit une requète POST qui permet de modifier le chat avec l'id <catId>
 
 # Configurations
 
