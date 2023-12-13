@@ -1,5 +1,5 @@
 # Choix de l'hébergement 
-<img src="https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/1dd408fd-33b5-403f-aa0e-e7db55964fc6" width="500" height="500" alt="DigitalOcean_logo svg"/>
+<img src="https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/1dd408fd-33b5-403f-aa0e-e7db55964fc6" width="250" height="250" alt="DigitalOcean_logo svg"/>
 
 
 ### 1. Facilité d'Utilisation :
