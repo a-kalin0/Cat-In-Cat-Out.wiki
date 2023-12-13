@@ -19,6 +19,7 @@ Nous pouvons choisir directement si nous voulons attacher un space de stockage p
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/aee440d4-ac50-40ac-b6b6-a7d20a458f21)
 </details>
+
 # Devops et CI/CD
 
 Un github action a été mis en place pour effectuer les tests unitaires de django automatiquement lors d'un push sur la branche main
