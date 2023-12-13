@@ -2,7 +2,7 @@
 
 ### 1. Analyse de la US individuelle
 
-[lien vers la description de la US dans le backlog](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/20)
+[US 32 : En tant qu'utilisateur, j'aimerai pouvoir enregistrer un nouveau chat dans mon profil](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/20)
 
 ### 2. Présentation de la US individuelle
 
@@ -12,7 +12,7 @@
 
 ### 1. Analyse de la US individuelle
 
-[lien vers la description de la US dans le backlog](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190542)
+[TT08 : Je veux que le module puisse passer d'un état allumé à un mode veille](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190542)
 
 ### 2. Présentation de la US individuelle
 
@@ -22,7 +22,7 @@
 
 ### 1. Analyse de la US individuelle
 
-[lien vers la description de la US dans le backlog](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/38)
+[US25 : En tant qu'utilisateur, je veux voir un graphique de base qui résume les habitudes de sortie/entrée de mon chat lorsque je consulte l'application pour la première fois](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/38)
 
 ### 2. Présentation de la US individuelle
 
@@ -32,7 +32,7 @@
 
 ### 1. Analyse de la US individuelle
 
-[lien vers la description de la US dans le backlog](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190046) et [lien vers la description de la US dans le backlog](https://github.com/users/a-kalin0/projects/1?pane=issue&itemId=45512402)
+[TT06 : Je veux que le module puisse prendre une vidéo lorsque le capteur détecte l'entrée/sortie du chat de la chatière](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190046) et [TT13 : Je veux qu'un screenshot de la vidéo soit pris lors du passage d'un chat afin que le client puisse voir de ses yeux sur le site ce qui est passé par sa chatière](https://github.com/users/a-kalin0/projects/1?pane=issue&itemId=45512402)
 
 ### 2. Présentation de la US individuelle
 
