@@ -48,6 +48,7 @@ Ici on effectue une requête POST sur le serveur et on vérifie qu'il y a bien u
 
 Résultats : 
 A COMPLETER
+
 - le second teste qu'aucune données n'est envoyées:
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/ae3c09d0-a984-46f0-b31a-4bf6a2bf956b)
  
