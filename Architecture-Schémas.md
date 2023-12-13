@@ -27,13 +27,11 @@ Blabla
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/93054207/81aa74ab-4ddc-4df9-a049-bd12ec2520c9)
 
-## Schéma UML
-
 
 
 # Structure de l'application
 
-Blabla
+Le serveur django fournis les pages html au client, dans certains cas il peut n'envoyer qu'un json qui sera utilisé pour modifier la page grace à du js chargé chez le client. Le client communique avec le serveur via une api structurée en vues, à chaque vue est associé un ensemble de méthodes et de fonctions qui traitent la requête. Une de ces vue est utilisée par le raspberry intégré au produit, qui envoie au besoin des informations au serveur
 
 # Conception de la DB
 
