@@ -45,7 +45,7 @@ De cette façon nous allons simplifier beaucoup d'étapes.
 Nous pouvons sélectionner les branches qu'on veut déployer dans notre site. 
 
 > [!IMPORTANT]
-> À chaque fois qu'on met à jour la branche qui a été choisi pour le déploiement DigitalOcean fait un redéploiement du site. C'est-à-dire que si le serveur Django a des mises à jour, il sera déployer immédiatement, il garde une étape du site en cache de cette manière pour l'utilisateur il n'y aura pas de coupures du service.
+> À chaque fois qu'on met à jour la branche qui a été choisi pour le déploiement, DigitalOcean fait un redéploiement du site. C'est-à-dire que si le serveur Django a des mises à jour, il sera déployer immédiatement, il garde une étape du site en cache de cette manière pour l'utilisateur il n'y aura pas de coupures du service.
 
 <details>
 <summary>
