@@ -24,8 +24,9 @@ Repenser : Le concept de chatière connectée, bien qu'il existe, demandait de r
 
 ## Démarche RSE
 
-Recherche de matériau
-Mode veille
+Les premières recherches de matériaux ont été effectuées avec comme priorité de trouver des matériaux les plus éco-responsable possible.
+
+Un système de mode veille à été développé afin de consommer le moins possible
 
 ## Green IT
 
