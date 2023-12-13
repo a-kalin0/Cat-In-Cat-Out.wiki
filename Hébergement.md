@@ -60,3 +60,12 @@ Le domaine qu'on a acheté chez le Registrar OVH : **cico.ovh ** a été migré 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/0bcc7700-382a-4993-853f-c8c0d5c1b302)
 </details>
 
+Ensuite, quand l'application a déjà été déployée on peut assigner directement le domaine dans les paramètres de notre composant c'est-à-dire le projet CICO.
+
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/266fcf1f-3bb7-4138-b3d9-e6b9028edea3)
+
+> [!NOTE]
+> DigitalOcean offre un nom de domaine gratuit que nous pourrions utiliser dans l'application, mais nous avons considéré que c'est plus profesionnel d'avoir un nom de domaine qui répresente notre application.
+
+
+
