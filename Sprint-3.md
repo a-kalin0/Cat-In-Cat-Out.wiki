@@ -4,37 +4,37 @@ Auteur:
 
 - Antho et Oli
 
-. bosser sur l'eletronique (proteus)
+Bosser sur l'eletronique (proteus)
 
 - Tatiana
 
-. a du mal à voir comment connecter un raspery au serveur--> Lucas va l'aider pour trouver des sources
+A du mal à voir comment connecter un raspery au serveur--> Lucas va l'aider pour trouver des sources
 
-. modelisation 3D
+Modelisation 3D
 
 - Arthur
 
-. aimerait faire le dev web : github-action et tests
+Aimerait faire le dev web : github-action et tests
 
 - Carlos
 
-. continuer le front-end sur la connexion utilisateur (page d'accueil)
+Continuer le front-end sur la connexion utilisateur (page d'accueil)
 
-. continue le back-end avec Lucas
+Continue le back-end avec Lucas
 
 - Antoine
 
-. va commander les pièces ajd
+Va commander les pièces ajd
 
-. continuer la modélisation 3D pour savoir ou placer les capteurs
+Continuer la modélisation 3D pour savoir ou placer les capteurs
 
-. trancher sur le système de fixation
+Trancher sur le système de fixation
 
 - Lucas
 
-. modifier la création de compte
+Modifier la création de compte
 
-. mettre en place la DB en local puis en ligne
+Mettre en place la DB en local puis en ligne
 
 
 # Daily Scrum Meeting
@@ -134,3 +134,52 @@ Auteur:
 # Sprint Review
 
 # Sprint Retrospective
+
+- olivia :
+
+Déçue de l'avancement pendant les vacances 
+Pense qu'on aurait pu se voir à toussaint
+Il faut mettre au clair pour les US perso en elec
+Content du matériel 
+Content de la motivation de l'équipe
+Propose l'ajout d'une colonne backlog elec
+
+- Arthur :
+
+On a du retard
+Pense n'avoir pas fait assez
+Content de son travail sur le smtp et code en général
+Reste bien motivé 
+
+- Lucas:
+
+Content de l'avancement elec
+Inquétude niveau vitesse 
+Peut de temps pour le projet à cause des autres 
+Pense à un retravail du backlog
+
+- Carlos :
+
+Content des US perso dev
+Un peut en retard mais confiant car l'elec arrive
+Propose qu'un electronicien vienne aider la progra , pouvant switcher entre les deux
+Pense à un retravail du backlog
+
+- Tati :
+
+A la traine niveau elec
+Pas efficace sur l'elec , aurait du faire les taches tech elec pour miex travailler
+Incite a bien encoder les biblio sur Zotero et le wiki
+
+- Antoine :
+
+Content de l'équipe dev 
+A encore des doutes sur des points matériels
+Motivé car l'elec est enfin là
+
+- Antony :
+
+On est en retard (surtout elec)
+Un peut perdu sur quoi travailler 
+Approuve la propo qu'un elec vient en progra
+Content de l'équipe dev
