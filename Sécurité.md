@@ -32,6 +32,9 @@
 
 => Afin de sécuriser le contenu des requètes, il faudrait le passer en https
 
+-Le nom de certaines routes API est visible dans le code de la page
+
+=>Trouver comment cacher/encoder ces noms du point de vue de l'utilisateur
 
 ## Suivi de la sécurisation
 
