@@ -18,6 +18,8 @@ Environs 70% de coverage
    -un chat pour l'user testé
    -un record IN, puis un record OUT, puis un autre record IN dans cet ordre
 
+https://github.com/a-kalin0/Cat-In-Cat-Out/blob/main/CICO/tests.py
+
 [A indiquer : 
 - le nombre de test, 
 - le code coverage
