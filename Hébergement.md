@@ -1,4 +1,7 @@
 # Choix de l'hébergement 
+![1024px-DigitalOcean_logo svg](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/1dd408fd-33b5-403f-aa0e-e7db55964fc6)
+
+
 
 ### 1. Facilité d'Utilisation :
 Digital Ocean se distingue par sa plateforme conviviale, facilitant ainsi la gestion des ressources et la configuration des services, même pour les membres de notre équipe moins familiers avec les environnements cloud.
