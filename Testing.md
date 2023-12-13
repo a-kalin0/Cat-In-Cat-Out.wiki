@@ -24,15 +24,6 @@ https://github.com/a-kalin0/Cat-In-Cat-Out/blob/main/CICO/tests.py
 
 2)testListContainsAll
 
-[A indiquer : 
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
 
 Blabla
 
