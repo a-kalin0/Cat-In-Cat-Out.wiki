@@ -185,15 +185,15 @@ pour jeudi : travail électronique
 
 # Sprint Review
 
-. Sécuriser les données de login/mdp en front pour voyage vers la backend
+- Sécuriser les données de login/mdp en front pour voyage vers la backend
 
-. traiter les injection sql avec django
+- Traiter les injection sql avec django
 
-. faire une db diff par client
+- Faire une db diff par client
 
-. Filtrer ce qu'on stock pour image (pas un .exe) 
+- Filtrer ce qu'on stock pour image (pas un .exe) 
 
-. Bien compléter le suivi
+- Bien compléter le suivi
 
 # Sprint Retrospective
 
