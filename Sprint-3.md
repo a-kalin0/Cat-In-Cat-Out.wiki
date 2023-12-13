@@ -1,16 +1,16 @@
-Auteur: 
+Auteur : Antoine Moens Pennewaert
 
 # Sprint Planning Meeting
 
 - Antho et Oli
 
-Bosser sur l'eletronique (proteus)
+Bosser sur l'électronique (proteus)
 
 - Tatiana
 
 A du mal à voir comment connecter un raspery au serveur--> Lucas va l'aider pour trouver des sources
 
-Modelisation 3D
+Modélisation 3D
 
 - Arthur
 
@@ -91,7 +91,7 @@ Mettre en place la DB en local puis en ligne
 
 . fait : Maquette page profil chat.
 
-         Continuer foramtion django.
+         Continuer formation django.
 
 
 - Arthur :
@@ -130,8 +130,70 @@ Mettre en place la DB en local puis en ligne
 
 . fait : Modélisation 3d formation.
 
+## Sprint meeting 07/11/2023
+-------------------------------
+
+- Olivia :
+
+fait : /
+
+pour jeudi : travail wiki
+             travail électronique 
+
+
+- Arthur :
+
+fait : Commencement US perso (US:19)
+
+pour jeudi : travail US 20 et 21
+
+
+- Lucas:
+
+fait : refactoring du backlog
+
+
+- Carlos :
+
+Fait: travail US perso (32) 
+
+pour jeudi : US perso (32)
+
+
+- Tati :
+
+fait : Gestion Zotero (bibliographie)
+
+pour jeudi : travail électronique 
+
+
+
+- Antoine :
+
+fait : réception final pièce
+       recherche installation Raspberry 
+       recherche alimentation
+
+pour jeudi : travail électronique 
+
+
+- Antony :
+
+fait : recherche code caméra et capteur
+
+pour jeudi : travail électronique
 
 # Sprint Review
+
+. Sécuriser les données de login/mdp en front pour voyage vers la backend
+
+. traiter les injection sql avec django
+
+. faire une db diff par client
+
+. Filtrer ce qu'on stock pour image (pas un .exe) 
+
+. Bien compléter le suivi
 
 # Sprint Retrospective
 
@@ -154,7 +216,7 @@ Reste bien motivé
 - Lucas:
 
 Content de l'avancement elec
-Inquétude niveau vitesse 
+Inquiétude niveau vitesse 
 Peut de temps pour le projet à cause des autres 
 Pense à un retravail du backlog
 
@@ -162,13 +224,13 @@ Pense à un retravail du backlog
 
 Content des US perso dev
 Un peut en retard mais confiant car l'elec arrive
-Propose qu'un electronicien vienne aider la progra , pouvant switcher entre les deux
+Propose qu'un électronicien vienne aider la progra , pouvant switcher entre les deux
 Pense à un retravail du backlog
 
 - Tati :
 
 A la traine niveau elec
-Pas efficace sur l'elec , aurait du faire les taches tech elec pour miex travailler
+Pas efficace sur l'elec , aurait du faire les taches tech elec pour mieux travailler
 Incite a bien encoder les biblio sur Zotero et le wiki
 
 - Antoine :
