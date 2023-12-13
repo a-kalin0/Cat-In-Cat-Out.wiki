@@ -16,7 +16,7 @@
 
 ### 2. Présentation de la US individuelle
 
-[Lien URL](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/[UserStory_AnthonyIv.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_AnthonyIv.mp4?csf=1&web=1&e=bzd2pv)?csf=1&web=1&e=bzd2pv)
+[Lien URL](https://ephec.sharepoint.com/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/_layouts/15/stream.aspx?id=%2Fsites%2FProjetdintgrationtudiants2023-Groupe2-CICOCatInCatOut%2FDocuments%20partages%2FG2%20-%20CICO%20%28Cat%20In%20Cat%20Out%29%2FUS%20persos%2FUserStory_CarlosIglesias%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
 # US perso ARTHUR KALINOWSKA
 
@@ -26,7 +26,7 @@
 
 ### 2. Présentation de la US individuelle
 
-[Lien URL](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/[UserStory_ArthurKalinowska.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_ArthurKalinowska.mp4?csf=1&web=1&e=iqCgP0)?csf=1&web=1&e=iqCgP0)
+[Lien URL](https://ephec.sharepoint.com/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/_layouts/15/stream.aspx?id=%2Fsites%2FProjetdintgrationtudiants2023-Groupe2-CICOCatInCatOut%2FDocuments%20partages%2FG2%20-%20CICO%20%28Cat%20In%20Cat%20Out%29%2FUS%20persos%2FUserStory_ArthurKalinowska%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
 # US perso OLIVIA KINNEN
 
@@ -38,7 +38,7 @@
 
 ### 2. Présentation de la US individuelle
 
-[Lien URL](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/[UserStory_OliviaKinnen.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_OliviaKinnen.mp4?csf=1&web=1&e=9pk6hR)?csf=1&web=1&e=9pk6hR)
+[Lien URL](https://ephec.sharepoint.com/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/_layouts/15/stream.aspx?id=%2Fsites%2FProjetdintgrationtudiants2023-Groupe2-CICOCatInCatOut%2FDocuments%20partages%2FG2%20-%20CICO%20%28Cat%20In%20Cat%20Out%29%2FUS%20persos%2FUserStory_OliviaKinnen%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
 # US perso ANTOINE MOENS PENNEWAERT
 
@@ -75,4 +75,4 @@
 
 ### 2. Présentation de la US individuelle
 
-[Lien URL](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/[UserStory_TatianaSaragossi.mp4](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/Documents%20partages/G2%20-%20CICO%20(Cat%20In%20Cat%20Out)/US%20persos/UserStory_TatianaSaragossi.mp4?csf=1&web=1&e=dws4E2)?csf=1&web=1&e=dws4E2)
+[Lien URL](https://ephec.sharepoint.com/sites/Projetdintgrationtudiants2023-Groupe2-CICOCatInCatOut/_layouts/15/stream.aspx?id=%2Fsites%2FProjetdintgrationtudiants2023-Groupe2-CICOCatInCatOut%2FDocuments%20partages%2FG2%20-%20CICO%20%28Cat%20In%20Cat%20Out%29%2FUS%20persos%2FUserStory_TatianaSaragossi%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
