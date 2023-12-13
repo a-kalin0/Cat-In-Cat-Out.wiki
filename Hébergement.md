@@ -26,8 +26,32 @@ La sécurité étant au cœur de nos préoccupations, l'engagement de Digital Oc
 
 # Configuration de l'hébergement
 
-Blabla
+Nous avons utilisés les crédits qui sont donnés par GitHub Student Pack, on a $200 dollars pour avoir plusieurs composants pour l'hébergement.
+
+Grâce à DigitalOcean il ne faut pas faire beaucoup de configurations en dehors du panneau de configuration, tout ce qui est "déploiement du serveur" est geré automatiquement dans un conteneur Docker par l'outil de création d'applications de Digital Ocean.
 
 # Mise en place 
 
-Blabla
+<details>
+<summary> Pour configurer l'hébergement on a utilisé le déploiement par application offert par DigitalOcean, de cette manière nous pouvons sélectionner le _repository_ sur GitHub directement</summary>
+
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/ebcbd551-aa87-43a4-853f-9722e749d9a7)
+</details>
+
+De cette façon nous allons simplifier beaucoup d'étapes.
+
+Nous pouvons sélectionner les branches qu'on veut déployer dans notre site. 
+
+<details>
+<summary>
+Nous pouvons choisir directement si on veut attacher un space de stockage pour notre application, ajouter les variables d'environnement avec option de chiffrement directement intégré. Protégeant ainsi les clés d'accès ou les mots de passe qui seront utilisés.</summary>
+
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/aee440d4-ac50-40ac-b6b6-a7d20a458f21)
+</details>
+
+<details>
+<summary>
+Le domaine qu'on a acheté chez le Registrar OVH : **cico.ovh** a été migré vers les name serveurs de DigitalOcean pour avoir une gestion automatique du DNS.</summary>
+
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/0bcc7700-382a-4993-853f-c8c0d5c1b302)
+</details>
