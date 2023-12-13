@@ -42,8 +42,39 @@ Le serveur django fournis les pages html au client, dans certains cas il peut n'
 - cats: table qui stocke les chats, leur propriétaire et leurs détails
 
 # API 
+A chaque url est associé une vue, la vue regarde quel méthode http est utilisée et traite la requête en conséquence.
 
-Le site a été designé pour qu'un minimum de requêtes du client vers la DB soit possible, afin d'utiliser au maximum l'orm de django, ce qui assure une meilleure sécurité, mais certaines routes d'API vers la db on quand même été prévues, elles sont utiles pour ne pas avoir a rafraichir la page après l'obtention de données:
+"connexion/<str:formType>"
+
+Renvoie la page de connexion, avec un formulaire différent en fonction du formtype
+
+"logout"
+
+déconnecte l'utilisateur et redirige vers la page de connexion
+
+"faq"
+
+Renvoie la page de faq
+
+"contact"
+
+Renvoie la page de contact
+
+"profileIndex"
+
+Vérifie l'identité de l'utilisateur et renvoie sa page de profil si bien authentifié
+
+"postRaspberry"
+
+url utilisée par le raspberry, traite la requête post pour enregistrer les informations reçues 
+
+"forgotpassword"
+
+Renvoie la page permettant d'envoyer le mail de réinitialisation de mot de passe
+
+'mail_sent'
+
+Renvoie la page demandant le code de validation envoyé par mail
 
 'add_cat/'
 
