@@ -32,6 +32,8 @@ Grâce à DigitalOcean il ne faut pas faire beaucoup de configurations en dehors
 
 # Mise en place 
 
+## Application
+
 <details>
 <summary> Pour configurer l'hébergement on a utilisé le déploiement par application offert par DigitalOcean, de cette manière nous pouvons sélectionner le _repository_ sur GitHub directement</summary>
 
