@@ -13,6 +13,7 @@ Les données collectées par la caméra et les capteurs vont être envoyés via 
 ![Diagramme_logique_](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/419653cf-ab7b-487e-93e1-a8401ebb07f3)
 
 ### Schéma logique
+A COMPLETER
 Ce schéma risque d'encore un peu changer d'ici la présentation finale.
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/3e1fa715-dc32-4714-8ea0-0ccc14b2324b)
