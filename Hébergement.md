@@ -49,9 +49,12 @@ Nous pouvons choisir directement si on veut attacher un space de stockage pour n
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/aee440d4-ac50-40ac-b6b6-a7d20a458f21)
 </details>
 
+## Domaine
+
 <details>
 <summary>
 Le domaine qu'on a acheté chez le Registrar OVH : **cico.ovh ** a été migré vers les name serveurs de DigitalOcean pour avoir une gestion automatique du DNS.</summary>
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/0bcc7700-382a-4993-853f-c8c0d5c1b302)
 </details>
+
