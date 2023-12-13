@@ -38,7 +38,17 @@ Blabla
 
 # Tests d'intégration : Bilan 
 
-Blabla
+La TT01 étant plus une tâche technique de la connexion entre le Raspberry et le serveur, seul des tests d'intégration sous Postman ont été réalisés.
+Les tests ont été réalisé sur un serveur tournant en local sur l'ordinateur et non sur le serveur distant.
+
+2 tests ont été réalisés : 
+- le premier teste que des données sont correctement reçu par le serveur. 
+Ici on effectue une requête POST sur le serveur et on vérifie qu'il y a bien un statut 200 qui est renvoyé et si le message de succès d'enregistrement des photos est bien envoyé en réponse à la requête.
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/7438c81a-400f-4e29-82af-a6c12c5f8b9d)
+
+- le second teste qu'aucune données n'est envoyées:
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/ae3c09d0-a984-46f0-b31a-4bf6a2bf956b)
+ 
 
 # Tests end-to-end : Bilan 
 
