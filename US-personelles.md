@@ -71,7 +71,7 @@
 
 ### 1. Analyse de la US individuelle
 
-[lien vers la description de la US dans le backlog]
+[TT01 : Je veux que l'heure d'entrée/sortie et la photo soient envoyé au serveur de manière sécurisé lorsque le chat passe la chatière](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44186352)
 
 ### 2. Présentation de la US individuelle
 
