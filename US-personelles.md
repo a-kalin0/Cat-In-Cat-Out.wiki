@@ -32,7 +32,9 @@
 
 ### 1. Analyse de la US individuelle
 
-[TT06 : Je veux que le module puisse prendre une vidéo lorsque le capteur détecte l'entrée/sortie du chat de la chatière](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190046) et [TT13 : Je veux qu'un screenshot de la vidéo soit pris lors du passage d'un chat afin que le client puisse voir de ses yeux sur le site ce qui est passé par sa chatière](https://github.com/users/a-kalin0/projects/1?pane=issue&itemId=45512402)
+[TT06 : Je veux que le module puisse prendre une vidéo lorsque le capteur détecte l'entrée/sortie du chat de la chatière](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190046) 
+
+[TT13 : Je veux qu'un screenshot de la vidéo soit pris lors du passage d'un chat afin que le client puisse voir de ses yeux sur le site ce qui est passé par sa chatière](https://github.com/users/a-kalin0/projects/1?pane=issue&itemId=45512402)
 
 ### 2. Présentation de la US individuelle
 
