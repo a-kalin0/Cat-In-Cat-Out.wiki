@@ -16,7 +16,7 @@ Carlos Iglesias Garcia | iglesias1602  | [US32](https://github.com/a-kalin0/Cat-
 Anthony Iv | Antho3004   | [TT08](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190542)
 Arthur Kalinowska | a-kalin0   | [US25](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/38)
 Olivia Kinnen | o-kinnen   | [TT06](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44190046) & [TT13](https://github.com/users/a-kalin0/projects/1?pane=issue&itemId=45512402)
-Antoine Moens Pennewaert | Fire-Aspect  |
+Antoine Moens Pennewaert | Fire-Aspect  | [TT10](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=45505404)
 Lucas Pironet | PirLucas  | [US03](https://github.com/a-kalin0/Cat-In-Cat-Out/issues/62)
 Tatiana Saragossi | tatianaephec | [TT01](https://github.com/users/a-kalin0/projects/1/views/1?pane=issue&itemId=44186352)   
 
