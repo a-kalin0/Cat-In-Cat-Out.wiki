@@ -20,6 +20,10 @@ Environs 70% de coverage
 
 https://github.com/a-kalin0/Cat-In-Cat-Out/blob/main/CICO/tests.py
 
+1)testDisplayOnProfileIndex
+
+2)testListContainsAll
+
 [A indiquer : 
 - le nombre de test, 
 - le code coverage
