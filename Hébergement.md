@@ -67,5 +67,30 @@ Ensuite, quand l'application a déjà été déployée on peut assigner directem
 > [!NOTE]
 > DigitalOcean offre un nom de domaine gratuit que nous pourrions utiliser dans l'application, mais nous avons considéré que c'est plus profesionnel d'avoir un nom de domaine qui répresente notre application.
 
+## Base de données
+<details>
+<summary>
+La DB a été déployée dans un composant qui peut être offert par DigitalOcean. Nous avons finalement décidé d'utiliser un composant PostGreSQL. 
+
+Dans ce composant il y a déjà du monitoring qui est implémenté pour voir l'utilisation des ressources et les queries qui sont utilisés. On a un suivi de tout ce qui se passe dans la base de données.
+</summary>
+
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/219ff0d7-0cd9-45a0-bb9b-2d893bf0d5e5)
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/afc4843d-7842-45a7-8d54-461627a1f853)
+
+
+</details>
+
+> [!NOTE]
+> Nous pourrions même mettre en place des alertes pour prévenir le gestionnaire du site s'il y a des problèmes avec les ressources de la DB, l'application, etc.
+
+## Media
+
+Dans notre application les utilisateurs peuvent ajouter des images de leur(s) chat(s). On stocke les images ailleurs dans ce qu'on appel des "spaces", ici on peut gérer le téléchargement des données des utilisateurs.
+
+Nous stockons aussi dans ces "spaces" les ressources *statiques* que notre application utilise, ces données consistent dans les images, polices, du code accesible par tout le monde.
+
+> [!NOTE]
+> Nous avons mis en place, bien évidemment des mécanismes de sécurité pour empêcher n'importe quel utilisateur d'accéder aux ressources qui ne sont pas a lui.
 
 
