@@ -38,15 +38,11 @@
 
 ## Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
-
-Blabla
+Django affiche un log de toutes les requêtes qui lui parviennent.
 
 ## Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
-
-Blabla
+Ca aurait été l'idéal, mais par manque de temps et de recherches, ça n'a pas été fait.
 
 # Tests End-To-End
 
