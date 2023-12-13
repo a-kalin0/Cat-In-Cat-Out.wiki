@@ -12,7 +12,11 @@ Les tests d'intégrations seront effectués via postman
 
 Environs 70% de coverage
 
-vérification de l'existence du tableau pour des valeurs normales dans la db
+1) Vérifie qu'un tableau apparait bien dans la page
+
+2) Vérifie que le tableau possede bien les bonnes valeurs quand il y a dans la db:
+   -un chat pour l'user testé
+   -un record IN, puis un record OUT, puis un autre record IN dans cet ordre
 
 [A indiquer : 
 - le nombre de test, 
