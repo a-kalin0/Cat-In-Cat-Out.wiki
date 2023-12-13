@@ -44,7 +44,5 @@ Il est indéniable que le projet aurais pu être d'avantage testé, mais en cons
 
 
 
-Blabla
-
 
 
