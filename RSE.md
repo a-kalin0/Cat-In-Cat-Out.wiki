@@ -1,3 +1,5 @@
+[A compléter]
+
 # Réflexions
 
 * Éthique animale : Le projet peut contribuer à une meilleure compréhension des besoins et du comportement des animaux domestiques, favorisant ainsi une prise de décision plus éclairée en matière de soins et de bien-être animal.
@@ -44,4 +46,3 @@ Un système de mode veille à été développé afin de consommer le moins possi
 2) [1.4.4 Redimensionnement du texte](https://www.w3.org/TR/WCAG21/#resize-text)
 3) [1.4.10 Redistribution](https://www.w3.org/TR/WCAG21/#reflow) (pairé avec 1.4.4)
 4) [3.2.3 Navigation cohérente](https://www.w3.org/TR/WCAG21/#consistent-navigation)
-[A completer]
