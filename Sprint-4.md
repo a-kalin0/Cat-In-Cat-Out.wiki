@@ -1,8 +1,38 @@
 Auteur: Anthony Iv
 
 # Sprint Planning Meeting
+**Tatiana** : 
+- Valider son US perso en electronique
+- Bien faire le backlog tache tech
+- Compléter le wiki sécurité schéma logique 
+- Penser à la communication Raspberry - serveur
 
+**Olivia** : 
+- Faire le Backlog électronique
+- Photo prise sur la détection de mouvement
+- Trouver sa US perso
+- Faire les Maquettes US dev
 
+**Lucas** : 
+- Ordre de priorité du backlog
+- Sécurité dev
+
+**Antoine** : 
+- Faire le Backlog électronique
+- US électronique
+- Trancher alimentation , besoin PCB , système de fixation 
+
+**Anthony** : 
+- Faire le Backlog électronique
+- Trouver US perso
+
+**Carlos** : 
+- Va faire sa US perso
+
+**Arthur** : 
+- Trouver sa US perso 
+- Avancer dans les US de compte
+- Finir la réinitialisation de mdp
 
 # Daily Scrum Meeting
 ## Sprint meeting du 14/11/2023
