@@ -90,6 +90,9 @@ Dans notre application les utilisateurs peuvent ajouter des images de leur(s) ch
 
 Nous stockons aussi dans ces "spaces" les ressources *statiques* que notre application utilise, ces données consistent dans les images, polices, du code accesible par tout le monde.
 
+![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/341511ce-6a5f-44c6-8d38-6e62b57636eb)
+
+
 > [!NOTE]
 > Nous avons mis en place, bien évidemment des mécanismes de sécurité pour empêcher n'importe quel utilisateur d'accéder aux ressources qui ne sont pas a lui.
 
