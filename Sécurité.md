@@ -25,8 +25,12 @@
 ## Failles connues et contre-mesures théoriques
 
 - Le serveur ne vérifie pas que c'est bien un raspberry qui envoie la requete post
-=>
--
+
+=> Envoyer dans la requète post un parametre que seul le raspberry est sensé connaite et vérifier qu'il est bien présent lors de la réception.
+
+- Le raspberry est en http
+
+=> Afin de sécuriser le contenu des requètes, il faudrait le passer en https
 
 
 ## Suivi de la sécurisation
