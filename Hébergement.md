@@ -60,7 +60,7 @@ Nous pouvons choisir directement si nous voulons attacher un space de stockage p
 
 <details>
 <summary>
-Le domaine qu'on a acheté chez le Registrar OVH : **cico.ovh ** a été migré vers les name serveurs de DigitalOcean pour avoir une gestion automatique du DNS.</summary>
+Le domaine que nous avons acheté chez le Registrar OVH : **cico.ovh ** a été migré vers les name serveurs de DigitalOcean pour avoir une gestion automatique du DNS.</summary>
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/0bcc7700-382a-4993-853f-c8c0d5c1b302)
 </details>
@@ -91,7 +91,7 @@ Dans ce composant il y a déjà du monitoring qui est implémenté pour voir l'u
 
 ## Media
 
-Dans notre application les utilisateurs peuvent ajouter des images de leur(s) chat(s). Nous stockons les images ailleurs dans ce qu'on appel des "spaces", ici nous pouvons gérer le téléchargement des données des utilisateurs.
+Dans notre application les utilisateurs peuvent ajouter des images de leur(s) chat(s). Nous stockons les images ailleurs dans ce que nous appelons des "spaces", ici nous pouvons gérer le téléchargement des données des utilisateurs.
 
 Nous stockons aussi dans ces "spaces" les ressources *statiques* que notre application utilise, ces données consistent dans les images, polices, du code accesible par tout le monde.
 
