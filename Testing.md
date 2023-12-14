@@ -10,7 +10,7 @@ Les tests d'intégrations seront effectués via postman
 
 2 Tests unitaires pour l'US 03
 
-Environs 70% de coverage
+Environs 70% de coverage (estimation personnelle)
 
 1) Vérifie qu'un tableau apparait bien dans la page
 
