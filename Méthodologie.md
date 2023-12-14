@@ -58,7 +58,11 @@ Nous utilisons VS Code et PyCharm comme environnement de développement.
 
 On est parti sur une branche 'dev' et sur cette branche chaque membre du groupe aura sa propre brache 'dev' qui développera des fonctionnalités, une fois une fonctionnalité fonctionnel il mergera vers la branche 'dev'. Quand on aura pas mal de fonctionnalités, on mergera vers la branche "main".
 
+### Métodologie pensée pour le projet
+
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/114412816/861c0108-3b7d-4c22-8ba4-041021528e09)
+
+### Comment nous avons implémenté cette idée
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/ebd3b43c-6b72-403f-b35c-1cb1754c0d16)
 
