@@ -46,3 +46,6 @@ Un système de mode veille à été développé afin de consommer le moins possi
 2) [1.4.4 Redimensionnement du texte](https://www.w3.org/TR/WCAG21/#resize-text)
 3) [1.4.10 Redistribution](https://www.w3.org/TR/WCAG21/#reflow) (pairé avec 1.4.4)
 4) [3.2.3 Navigation cohérente](https://www.w3.org/TR/WCAG21/#consistent-navigation)
+5) [2.1.2 Pas de piège au clavier](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
+6) [2.4.2 Titre de page](https://www.w3.org/TR/WCAG21/#page-titled)
+7) [3.1.1 Langue de la page](https://www.w3.org/TR/WCAG21/#language-of-page)
