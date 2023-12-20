@@ -22,7 +22,9 @@ Nous pouvons choisir directement si nous voulons attacher un space de stockage p
 
 # Devops et CI/CD
 
-Un GitHub action a été mis en place pour effectuer les tests unitaires de Django automatiquement lors d'un push sur la branche main.
+Pour garantir la stabilité du projet tout au long du développement, un GitHub action a été mis en place pour effectuer les tests unitaires de Django automatiquement lors d'un push sur la branche main.
+
+Le script installe les dépendances nécessaire, la migration de la base de données et enfin lance les tests. 
 
 Lien du script :
 
