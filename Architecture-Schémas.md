@@ -14,7 +14,7 @@ Les données collectées par la caméra et les capteurs vont être envoyés via 
 
 ### Schéma logique
 
-![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/3e1fa715-dc32-4714-8ea0-0ccc14b2324b)
+<img width="640" alt="image" src="https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/f71b8b37-19f1-4997-9830-5ecfa1f90f4e">
 
 ## Schéma DB
 
