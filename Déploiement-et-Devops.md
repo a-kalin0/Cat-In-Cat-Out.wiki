@@ -24,3 +24,7 @@ Nous pouvons choisir directement si nous voulons attacher un space de stockage p
 
 Un github action a été mis en place pour effectuer les tests unitaires de django automatiquement lors d'un push sur la branche main
 
+script:
+
+https://github.com/a-kalin0/Cat-In-Cat-Out/blob/main/.github/workflows/django.yml
+
