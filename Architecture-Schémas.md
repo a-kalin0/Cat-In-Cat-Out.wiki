@@ -16,11 +16,6 @@ Les données collectées par la caméra et les capteurs vont être envoyés via 
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/3e1fa715-dc32-4714-8ea0-0ccc14b2324b)
 
-
-## Schéma électronique
-
-Blabla
-
 ## Schéma DB
 
 ![image](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/93054207/81aa74ab-4ddc-4df9-a049-bd12ec2520c9)
