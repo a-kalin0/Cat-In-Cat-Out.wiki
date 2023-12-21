@@ -12,6 +12,12 @@ Les données collectées par la caméra et les capteurs vont être envoyés via 
 
 ![Diagramme_logique_](https://github.com/a-kalin0/Cat-In-Cat-Out/assets/92795126/419653cf-ab7b-487e-93e1-a8401ebb07f3)
 
+### Schéma de fonctionnement
+<img width="1095" alt="image" src="https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/27829c75-4492-48fa-84b9-3efc47cc75ab">
+
+<img width="1090" alt="image" src="https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/a2e5bac6-b5da-4f6e-a85e-8aeb05e7cfe3">
+
+
 ### Schéma logique
 
 <img width="640" alt="image" src="https://github.com/a-kalin0/Cat-In-Cat-Out/assets/71372332/f71b8b37-19f1-4997-9830-5ecfa1f90f4e">
